@@ -1,0 +1,693 @@
+title,model,year,price,mileage,transmission,fuel_type,location
+Toyota Agya,Agya,2022,179900,15000,Automatic,Petrol,Gauteng
+Toyota Agya,Agya,2022,179950,41957,Manual,Petrol,Gauteng
+Toyota Agya,Agya,2023,148000,47000,Manual,Petrol,Gauteng
+Toyota Agya,Agya,2022,168900,30768,Automatic,Petrol,Western Cape
+Toyota Agya,Agya,2021,144900,52000,Automatic,Petrol,Durban
+Toyota Agya,Agya,2021,149000,129624,Automatic,Petrol,Gauteng
+Toyota Agya,Agya,2020,139999,77636,Manual,Petrol,Gauteng
+Toyota Agya,Agya,2021,159900,60000,Manual,Petrol,Mpumalanga
+Toyota Avanza,Avanza,2021,269999,98000,Manual,Petrol,
+Toyota Avanza,Avanza,2021,259900,202566,Manual,Petrol,Gauteng
+Toyota Avanza,Avanza,2021,190000,69000,Manual,Petrol,Gauteng
+Toyota Avanza,Avanza,2020,293900,77022,Manual,Petrol,Mpumalanga
+Toyota Avanza,Avanza,2017,215000,153000,Manual,Petrol,Mpumalanga
+Toyota Corolla Cross,Corolla,2025,449995,5950,Automatic,Hybrid,
+Toyota Corolla Quest,Corolla,2023,249900,52349,Manual,Petrol,Gauteng
+Toyota Corolla Quest,Corolla,2018,169900,128308,Manual,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2024,333900,24401,Automatic,Petrol,Eastern Cape
+Toyota Corolla Cross,Corolla,2024,429990,53000,Automatic,Hybrid,
+Toyota Corolla Cross,Corolla,2023,349900,47500,Automatic,Petrol,Gauteng
+Toyota Corolla,Corolla,2017,199900,99000,Manual,Petrol,Limpopo
+Toyota Corolla Cross,Corolla,2023,429900,26000,Automatic,Petrol,Eastern Cape
+Toyota Corolla Cross,Corolla,2023,339900,151402,Automatic,Petrol,Mpumalanga
+Toyota Corolla Cross,Corolla,2022,349900,71756,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2023,419950,16384,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2023,339000,70000,Automatic,Petrol,Western Cape
+Toyota Corolla Quest,Corolla,2021,259900,44014,Automatic,Petrol,Western Cape
+Toyota Corolla Cross,Corolla,2024,399995,37986,Automatic,Hybrid,Gauteng
+Toyota Corolla Quest,Corolla,2021,189990,63270,Manual,Petrol,Eastern Cape
+Toyota Corolla Quest,Corolla,2022,239900,78200,Manual,Petrol,Western Cape
+Toyota Corolla Cross,Corolla,2021,319995,49561,Automatic,Petrol,Western Cape
+Toyota Corolla Quest,Corolla,2024,229700,27000,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2023,389900,48020,Automatic,Hybrid,Western Cape
+Toyota Corolla Quest,Corolla,2017,153500,103000,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2025,419899,6359,Automatic,Hybrid,Gauteng
+Toyota Corolla Quest,Corolla,2021,239900,60504,Automatic,Petrol,Eastern Cape
+Toyota Corolla Quest,Corolla,2023,269900,75000,Manual,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2025,399900,500,Automatic,Petrol,Gauteng
+Toyota Corolla,Corolla,2022,219900,112657,Manual,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2024,415900,38070,Automatic,Hybrid,Western Cape
+Toyota Corolla Quest,Corolla,2024,276900,31734,Manual,Petrol,Mpumalanga
+Toyota Corolla Cross,Corolla,2025,439000,6890,Automatic,Hybrid,Western Cape
+Toyota Corolla,Corolla,2018,179950,161360,Manual,Petrol,Gauteng
+Toyota Corolla,Corolla,2021,289950,90000,Automatic,Petrol,Free State
+Toyota Corolla Cross,Corolla,2025,439900,8848,Automatic,Hybrid,Western Cape
+Toyota Corolla Cross,Corolla,2024,399900,47482,Automatic,Hybrid,Western Cape
+Toyota Corolla Cross,Corolla,2024,369950,19935,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2024,270000,27000,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2024,389995,22513,Automatic,Hybrid,Western Cape
+Toyota Corolla Quest,Corolla,2017,159995,137000,Automatic,Petrol,Western Cape
+Toyota Corolla Cross,Corolla,2024,449950,21854,Automatic,Hybrid,Gauteng
+Toyota Corolla Quest,Corolla,2024,269900,40911,Automatic,Petrol,Free State
+Toyota Corolla Quest,Corolla,2024,269950,42938,Automatic,Petrol,Gauteng
+Toyota Corolla Quest,Corolla,2021,239500,77500,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2024,449990,26000,Automatic,Hybrid,
+Toyota Corolla Cross,Corolla,2025,339900,27337,Automatic,Petrol,Eastern Cape
+Toyota Corolla Cross,Corolla,2022,319995,65000,Automatic,Petrol,Free State
+Toyota Corolla Cross,Corolla,2024,359800,35811,Automatic,Petrol,Gauteng
+Toyota Corolla,Corolla,2017,235500,125000,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2025,414800,0,Automatic,Petrol,Gauteng
+Toyota Corolla Quest,Corolla,2018,149900,172800,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2022,299850,60331,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2023,299950,59989,Automatic,Petrol,Gauteng
+Toyota Corolla Quest,Corolla,2022,229900,119849,Manual,Petrol,Western Cape
+Toyota Corolla Cross,Corolla,2023,364900,32000,Automatic,Hybrid,Gauteng
+Toyota Corolla Cross,Corolla,2024,339950,31800,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2025,379950,7900,Automatic,Petrol,North West
+Toyota Corolla Cross,Corolla,2024,345900,41500,Automatic,Petrol,Gauteng
+Toyota Corolla Quest,Corolla,2024,269800,48300,Manual,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2022,349900,44380,Automatic,Petrol,Western Cape
+Toyota Corolla Quest,Corolla,2021,229900,66679,Manual,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2024,399995,30800,Automatic,Hybrid,Western Cape
+Toyota Corolla,Corolla,2021,219950,89000,Manual,Petrol,Gauteng
+Toyota Corolla Quest,Corolla,2021,234900,12112,Manual,Petrol,Mpumalanga
+Toyota Corolla Quest,Corolla,2018,159000,91200,Manual,Petrol,Western Cape
+Toyota Corolla Cross,Corolla,2024,389990,31226,Automatic,Hybrid,Western Cape
+Toyota Corolla Cross,Corolla,2025,494400,0,Automatic,Hybrid,Gauteng
+Toyota Corolla Cross,Corolla,2023,359900,41200,Automatic,Petrol,Gauteng
+Toyota Corolla Quest,Corolla,2020,219900,65916,Manual,Petrol,Eastern Cape
+Toyota Corolla Quest,Corolla,2024,264900,70447,Manual,Petrol,Western Cape
+Toyota Corolla Quest,Corolla,2021,229900,132000,Automatic,Petrol,
+Toyota Corolla Quest,Corolla,2020,134999,70000,Manual,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2025,374900,9,Automatic,Petrol,Gauteng
+Toyota Corolla Quest,Corolla,2023,252500,56000,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2025,369900,2600,Automatic,Petrol,Free State
+Toyota Corolla Quest,Corolla,2021,229990,91345,Manual,Petrol,Durban
+Toyota Corolla Cross,Corolla,2024,339900,59988,Automatic,Petrol,Western Cape
+Toyota Corolla Cross,Corolla,2025,359900,4527,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2024,419990,27500,Automatic,Hybrid,
+Toyota Corolla Cross,Corolla,2025,479900,20,Automatic,Petrol,
+Toyota Corolla,Corolla,2021,299900,63300,Automatic,Petrol,Gauteng
+Toyota Corolla,Corolla,2019,249950,128000,Manual,Petrol,Mpumalanga
+Toyota Corolla Cross,Corolla,2021,289900,78910,Automatic,Petrol,
+Toyota Corolla Cross,Corolla,2023,339000,46000,Automatic,Petrol,Gauteng
+Toyota Corolla Quest,Corolla,2024,259500,27000,Manual,Petrol,Western Cape
+Toyota Corolla Quest,Corolla,2019,160900,83999,Automatic,Petrol,Durban
+Toyota Corolla Cross,Corolla,2024,369900,52205,Automatic,Petrol,Western Cape
+Toyota Corolla Cross,Corolla,2024,369990,33140,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2024,405900,52922,Automatic,Hybrid,Western Cape
+Toyota Corolla Quest,Corolla,2021,219900,127553,Automatic,Petrol,
+Toyota Corolla,Corolla,2017,198500,177000,Manual,Diesel,Gauteng
+Toyota Corolla Cross,Corolla,2023,319900,26000,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2023,365995,50709,Automatic,Petrol,Western Cape
+Toyota Corolla Cross,Corolla,2025,379900,764,Automatic,Petrol,Eastern Cape
+Toyota Corolla Cross,Corolla,2021,299900,46618,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2023,309900,38000,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2024,399000,31353,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2022,349950,40120,Automatic,Hybrid,North West
+Toyota Corolla Cross,Corolla,2022,399900,33500,Automatic,Hybrid,Western Cape
+Toyota Corolla Cross,Corolla,2025,452200,0,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2021,279995,89245,Automatic,Petrol,Western Cape
+Toyota Corolla Quest,Corolla,2023,239000,51791,Manual,Petrol,Durban
+Toyota Corolla,Corolla,2020,299900,73500,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2025,429900,6500,Automatic,Hybrid,Gauteng
+Toyota Corolla Cross,Corolla,2024,389995,37085,Automatic,Petrol,Gauteng
+Toyota Corolla Cross,Corolla,2024,405900,43437,Automatic,Hybrid,Western Cape
+Toyota Corolla Cross,Corolla,2024,361900,22942,Automatic,Petrol,
+Toyota Corolla Cross,Corolla,2024,464900,15400,Automatic,Hybrid,Western Cape
+Toyota Corolla Cross,Corolla,2021,299995,69000,Automatic,Petrol,
+Toyota Corolla,Corolla,2020,241900,42336,Manual,Petrol,Durban
+Toyota Corolla Cross,Corolla,2025,419900,5465,Automatic,Petrol,Gauteng
+Toyota Corolla Quest,Corolla,2018,179995,46959,Manual,Petrol,Western Cape
+Toyota Corolla Cross,Corolla,2022,309995,77000,Automatic,Petrol,Western Cape
+Toyota Etios,Etios,2019,174800,45000,Manual,Petrol,North West
+Toyota Etios,Etios,2020,149995,61554,Manual,Petrol,Gauteng
+Toyota Etios,Etios,2020,169900,92433,Manual,Petrol,Western Cape
+Toyota Etios,Etios,2016,131900,49881,Manual,Petrol,Gauteng
+Toyota Etios,Etios,2019,159000,141341,Manual,Petrol,Western Cape
+Toyota Etios,Etios,2019,169900,63000,Manual,Petrol,Western Cape
+Toyota Etios,Etios,2017,129900,190000,Manual,Petrol,Gauteng
+Toyota Etios,Etios,2018,135900,101237,Manual,Petrol,Gauteng
+Toyota Etios,Etios,2017,129995,160300,Manual,Petrol,
+Toyota Etios,Etios,2016,96900,149872,Manual,Petrol,Gauteng
+Toyota Etios,Etios,2020,174900,66000,Manual,Petrol,Gauteng
+Toyota Etios,Etios,2019,169900,81200,Manual,Petrol,
+Toyota Etios,Etios,2021,124999,70000,Manual,Petrol,Gauteng
+Toyota Etios,Etios,2018,124900,136151,Manual,Petrol,Gauteng
+Toyota Fortuner,Fortuner,2025,669995,35987,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2021,699900,28000,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2023,539990,57265,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2021,539900,104600,Automatic,Diesel,Eastern Cape
+Toyota Fortuner,Fortuner,2022,569990,62914,Automatic,Diesel,
+Toyota Fortuner,Fortuner,2018,360000,157000,Manual,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2024,639900,39500,Automatic,Diesel,
+Toyota Fortuner,Fortuner,2023,599900,52400,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2023,529950,100460,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2021,529950,64000,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2018,399900,123000,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2016,369950,181100,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2017,359800,168852,Manual,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2025,699990,28707,Automatic,Diesel,
+Toyota Fortuner,Fortuner,2018,489900,112000,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2022,549900,80250,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2023,570000,65000,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2016,399950,83000,Manual,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2019,359990,207000,Automatic,Diesel,
+Toyota Fortuner,Fortuner,2016,359900,100549,Manual,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2017,359900,131938,Manual,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2016,339900,265000,Manual,Diesel,Mpumalanga
+Toyota Fortuner,Fortuner,2018,411900,123081,Automatic,Diesel,Durban
+Toyota Fortuner,Fortuner,2025,829900,15000,Automatic,Diesel,Limpopo
+Toyota Fortuner,Fortuner,2020,469900,149000,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2018,409900,164783,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2024,615950,50715,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2018,424900,127800,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2017,369900,251873,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2021,549995,93428,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2024,609900,40000,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2021,615000,46642,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2022,499950,78000,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2025,879900,20855,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2025,689900,5614,Automatic,Diesel,
+Toyota Fortuner,Fortuner,2017,469900,109970,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2017,379900,193000,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2018,414950,132500,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2020,559900,60397,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2023,640900,72255,Automatic,Diesel,North West
+Toyota Fortuner,Fortuner,2019,499900,82808,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2019,429900,94856,Automatic,Diesel,
+Toyota Fortuner,Fortuner,2018,399899,162800,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2023,689900,43000,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2020,409900,114000,Manual,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2021,619800,65050,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2019,429900,116809,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2018,459900,89600,Automatic,Diesel,
+Toyota Fortuner,Fortuner,2024,625400,46371,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2025,826400,0,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2021,509900,60200,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2016,399900,199000,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2025,669900,27100,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2024,574900,68000,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2023,669900,63568,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2017,349990,112800,Automatic,Petrol,Gauteng
+Toyota Fortuner,Fortuner,2021,559900,99621,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2017,349900,247000,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2025,914295,5,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2025,769000,2000,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2019,539900,60864,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2024,619000,18000,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2024,619800,53000,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2025,799900,0,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2020,489995,97561,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2023,649900,57000,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2019,389900,201000,Automatic,Diesel,Free State
+Toyota Fortuner,Fortuner,2018,419900,93000,Automatic,Diesel,
+Toyota Fortuner,Fortuner,2017,369900,261171,Automatic,Diesel,Limpopo
+Toyota Fortuner,Fortuner,2020,494900,108500,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2019,469900,116920,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2022,489900,60000,Manual,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2022,559995,32000,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2024,699950,31681,Automatic,Diesel,Mpumalanga
+Toyota Fortuner,Fortuner,2025,699900,20300,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2024,689900,31500,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2019,449995,139200,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2019,449990,112491,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2021,469995,74000,Manual,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2019,449950,113000,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2025,769900,20700,Automatic,Diesel,
+Toyota Fortuner,Fortuner,2021,499900,130213,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2016,419900,169000,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2025,899990,11771,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2025,999000,0,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2016,349950,164000,Manual,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2017,379500,267800,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2025,879900,5200,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2025,729800,28000,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2019,469995,149800,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2018,483900,45691,Automatic,Diesel,Durban
+Toyota Fortuner,Fortuner,2022,529950,105000,Automatic,Diesel,Gauteng
+Toyota Fortuner,Fortuner,2025,869900,4197,Automatic,Diesel,Eastern Cape
+Toyota Fortuner,Fortuner,2023,499900,116000,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2020,455000,106035,Automatic,Diesel,Western Cape
+Toyota Fortuner,Fortuner,2023,589900,89500,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2019,589900,112638,Automatic,Diesel,Limpopo
+Toyota Hilux,Hilux,2023,689900,136500,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2024,689900,39500,Automatic,Diesel,
+Toyota Hilux,Hilux,2021,439900,83813,Automatic,Diesel,
+Toyota Hilux,Hilux,2020,399900,165000,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2021,649900,111170,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2017,343900,152240,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2019,329900,302408,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2018,459899,182800,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,399995,12098,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2020,549995,91000,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2017,349900,245500,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2024,649995,37000,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2016,389900,237500,Automatic,Diesel,Eastern Cape
+Toyota Hilux,Hilux,2018,250000,106000,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,879900,17768,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2021,449900,80805,Manual,Diesel,Western Cape
+Toyota Hilux,Hilux,2025,819850,9853,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2022,474900,61000,Manual,Diesel,Western Cape
+Toyota Hilux,Hilux,2025,929900,3031,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2023,649990,55000,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,834900,500,Automatic,Diesel,Limpopo
+Toyota Hilux,Hilux,2024,629900,74780,Automatic,Diesel,Mpumalanga
+Toyota Hilux,Hilux,2023,549900,98720,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,599900,153040,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,689900,110522,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2020,539900,67068,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2022,439900,57000,Manual,Diesel,Eastern Cape
+Toyota Hilux,Hilux,2020,649900,96583,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,525474,82776,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,749950,58284,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2019,559900,113623,Automatic,Diesel,Mpumalanga
+Toyota Hilux,Hilux,2022,649900,65339,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2020,369900,108154,Manual,Diesel,Mpumalanga
+Toyota Hilux,Hilux,2023,609990,73000,Automatic,Diesel,Durban
+Toyota Hilux,Hilux,2017,386900,152634,Automatic,Diesel,Mpumalanga
+Toyota Hilux,Hilux,2020,369900,166000,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2022,479950,79000,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,564900,11100,Manual,Diesel,Western Cape
+Toyota Hilux,Hilux,2018,329995,202000,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,929900,1209,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,745900,5192,Automatic,Diesel,Mpumalanga
+Toyota Hilux,Hilux,2023,525000,80500,Manual,Diesel,Western Cape
+Toyota Hilux,Hilux,2025,1149990,143,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2022,479900,68100,Manual,Diesel,Mpumalanga
+Toyota Hilux,Hilux,2018,549900,117011,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,419950,1500,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2024,459900,49810,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2022,589995,147757,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2024,329999,86236,Manual,Diesel,Durban
+Toyota Hilux,Hilux,2023,569950,27500,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2022,749995,32000,Automatic,Petrol,Western Cape
+Toyota Hilux,Hilux,2018,259000,216373,Manual,Petrol,Western Cape
+Toyota Hilux,Hilux,2018,399990,230000,Automatic,Diesel,Durban
+Toyota Hilux,Hilux,2019,599950,160296,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2016,479900,146750,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2019,469990,147100,Manual,Diesel,
+Toyota Hilux,Hilux,2021,299900,191830,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,565000,38000,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,869950,1500,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2020,559900,150773,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2023,679900,121453,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,929900,1269,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2016,309995,157448,Manual,Diesel,Western Cape
+Toyota Hilux,Hilux,2025,599990,16000,Automatic,Diesel,
+Toyota Hilux,Hilux,2021,344900,77189,Manual,Petrol,Gauteng
+Toyota Hilux,Hilux,2018,309000,121000,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,699900,56500,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2025,649900,14500,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2017,299990,164000,Manual,Diesel,Eastern Cape
+Toyota Hilux,Hilux,2021,469900,134133,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,417900,0,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,579800,30556,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2020,479900,144341,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2019,359990,152382,Manual,Diesel,Eastern Cape
+Toyota Hilux,Hilux,2017,499900,182178,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,479900,65500,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2022,459950,54716,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2023,499900,129500,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2021,479900,78500,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2022,559900,169617,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2021,469900,200100,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2016,439899,136700,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2020,399950,156000,Automatic,Diesel,North West
+Toyota Hilux,Hilux,2020,309900,285000,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2020,330900,208856,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2020,379900,134899,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,679900,108241,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2019,379500,82018,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2021,339950,151000,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2018,289900,125142,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,769900,54500,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,813699,1,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2020,489900,98000,Manual,Diesel,Western Cape
+Toyota Hilux,Hilux,2019,479900,41485,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,749900,25000,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2018,254900,272135,Manual,Diesel,Durban
+Toyota Hilux,Hilux,2023,679900,132167,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2024,629990,75682,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2017,419900,300104,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2019,419990,261012,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2025,1080000,14891,Automatic,Diesel,
+Toyota Hilux,Hilux,2021,269000,70373,Manual,Petrol,Gauteng
+Toyota Hilux,Hilux,2018,395000,142000,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,619995,10,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,885700,0,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2022,299900,181000,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,399995,163562,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2018,519900,170292,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2020,489900,311728,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,399900,1000,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2021,499995,159950,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2021,579900,106000,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,729900,64404,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2017,479900,105700,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2017,429900,127711,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,589890,41900,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2019,545900,128657,Automatic,Diesel,Mpumalanga
+Toyota Hilux,Hilux,2021,459995,128500,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2024,639950,70799,Automatic,Diesel,Mpumalanga
+Toyota Hilux,Hilux,2025,372200,0,Manual,Petrol,Gauteng
+Toyota Hilux,Hilux,2021,249900,267360,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,369922,5,Manual,Petrol,Limpopo
+Toyota Hilux,Hilux,2025,579900,23469,Manual,Diesel,Limpopo
+Toyota Hilux,Hilux,2018,349995,205000,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,709900,73300,Manual,Diesel,Eastern Cape
+Toyota Hilux,Hilux,2016,389995,144346,Manual,Diesel,Western Cape
+Toyota Hilux,Hilux,2020,579995,79770,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2021,539900,95346,Manual,Diesel,Western Cape
+Toyota Hilux,Hilux,2017,289900,276500,Manual,Diesel,Western Cape
+Toyota Hilux,Hilux,2025,669900,500,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2021,539900,86250,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2022,649900,53500,Automatic,Diesel,Mpumalanga
+Toyota Hilux,Hilux,2021,299900,221250,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2022,569000,80500,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2021,692900,54871,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2019,459999,170800,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2021,599900,77050,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2021,599995,117214,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2021,289900,43283,Manual,Petrol,Gauteng
+Toyota Hilux,Hilux,2021,399900,182000,Manual,Diesel,Western Cape
+Toyota Hilux,Hilux,2016,399900,79030,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2021,389995,156800,Manual,Petrol,Gauteng
+Toyota Hilux,Hilux,2022,459900,208555,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2021,659900,68651,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2024,679500,78561,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2022,309950,80413,Manual,Petrol,Gauteng
+Toyota Hilux,Hilux,2016,439900,205000,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2023,799900,34000,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,799900,0,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2022,499500,41498,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2020,359900,81698,Manual,Diesel,Durban
+Toyota Hilux,Hilux,2022,639900,101162,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,779950,36262,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,829995,70252,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2019,449900,140948,Manual,Diesel,Mpumalanga
+Toyota Hilux,Hilux,2021,259000,103699,Manual,Diesel,Western Cape
+Toyota Hilux,Hilux,2020,529900,59465,Manual,Diesel,Mpumalanga
+Toyota Hilux,Hilux,2017,329995,278000,Manual,Diesel,
+Toyota Hilux,Hilux,2023,569900,64350,Automatic,Diesel,
+Toyota Hilux,Hilux,2017,349950,143121,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,554999,38000,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2024,979900,21000,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2024,650000,11000,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2016,349990,358058,Manual,Diesel,Free State
+Toyota Hilux,Hilux,2024,599900,73822,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2021,559900,123813,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2024,749990,27256,Automatic,Diesel,Durban
+Toyota Hilux,Hilux,2025,359900,110,Manual,Petrol,Gauteng
+Toyota Hilux,Hilux,2021,299995,162540,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,1029900,500,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2017,459950,218698,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,869900,0,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2020,349995,171600,Manual,Diesel,
+Toyota Hilux,Hilux,2025,566800,0,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2020,449900,227190,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2022,599950,67923,Manual,Diesel,Western Cape
+Toyota Hilux,Hilux,2022,389990,76208,Manual,Diesel,
+Toyota Hilux,Hilux,2017,349900,145000,Manual,Diesel,North West
+Toyota Hilux,Hilux,2023,739950,77422,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,699000,69371,Automatic,Petrol,Gauteng
+Toyota Hilux,Hilux,2022,429500,188000,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,542900,1,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2018,399999,167000,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,849900,8275,Automatic,Diesel,
+Toyota Hilux,Hilux,2017,299900,168074,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2025,407100,0,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,509995,96000,Manual,Diesel,Western Cape
+Toyota Hilux,Hilux,2019,399950,181700,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2018,349950,135955,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2023,418900,141787,Automatic,Diesel,North West
+Toyota Hilux,Hilux,2018,479900,98200,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2025,949900,500,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2019,335000,115000,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2017,234900,174251,Manual,Petrol,Gauteng
+Toyota Hilux,Hilux,2022,637900,140101,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2025,629644,11518,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2016,375900,228483,Manual,Diesel,Durban
+Toyota Hilux,Hilux,2025,645000,10301,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2021,469995,85000,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2023,399999,94000,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2024,569900,39984,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2020,379995,121589,Manual,Diesel,Western Cape
+Toyota Hilux,Hilux,2022,539950,58000,Automatic,Diesel,North West
+Toyota Hilux,Hilux,2017,379900,287025,Automatic,Diesel,Western Cape
+Toyota Hilux,Hilux,2020,395000,88000,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2022,419900,186778,Manual,Diesel,Mpumalanga
+Toyota Hilux,Hilux,2024,549900,42094,Automatic,Diesel,Limpopo
+Toyota Hilux,Hilux,2023,499900,41600,Automatic,Diesel,North West
+Toyota Hilux,Hilux,2022,449900,146200,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2020,429900,162719,Automatic,Diesel,
+Toyota Hilux,Hilux,2019,429990,64091,Automatic,Diesel,Durban
+Toyota Hilux,Hilux,2021,449900,146382,Automatic,Diesel,Gauteng
+Toyota Hilux,Hilux,2019,365900,200000,Manual,Diesel,Gauteng
+Toyota Hilux,Hilux,2018,269995,212000,Manual,Petrol,Western Cape
+Toyota Land Cruiser Prado,Land Cruiser,2025,1229900,16600,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 300,Land Cruiser,2023,1799900,63384,Automatic,Diesel,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2021,949000,56641,Automatic,Diesel,Limpopo
+Toyota Land Cruiser 79,Land Cruiser,2019,629900,193000,Manual,Diesel,Eastern Cape
+Toyota Land Cruiser 79,Land Cruiser,2025,1189000,10700,Automatic,Diesel,Western Cape
+Toyota Land Cruiser 300,Land Cruiser,2025,2170000,13500,Automatic,Diesel,Western Cape
+Toyota Land Cruiser Prado,Land Cruiser,2025,1322222,5,Automatic,Diesel,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2022,909000,54000,Automatic,Diesel,
+Toyota Land Cruiser 79,Land Cruiser,2019,799900,149000,Manual,Diesel,Gauteng
+Toyota Land Cruiser 300,Land Cruiser,2024,1949900,21000,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2025,1699900,1221,Automatic,Diesel,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2021,849920,58512,Automatic,Diesel,Limpopo
+Toyota Land Cruiser 300,Land Cruiser,2024,1899900,26000,Automatic,Petrol,Western Cape
+Toyota Land Cruiser 76,Land Cruiser,2023,1329900,11000,Manual,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2021,949990,59000,Manual,Diesel,Gauteng
+Toyota Land Cruiser 300,Land Cruiser,2025,2350000,168,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 300,Land Cruiser,2023,1859900,48500,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2025,1359900,500,Automatic,Diesel,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2024,1189900,48000,Automatic,Diesel,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2022,1029900,54000,Automatic,Diesel,Western Cape
+Toyota Land Cruiser Prado,Land Cruiser,2022,901900,62581,Automatic,Petrol,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2022,949900,68200,Automatic,Diesel,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2025,1329995,10708,Automatic,Diesel,Western Cape
+Toyota Land Cruiser 79,Land Cruiser,2022,1299900,24773,Manual,Diesel,
+Toyota Land Cruiser 79,Land Cruiser,2022,1099950,21000,Manual,Petrol,North West
+Toyota Land Cruiser 79,Land Cruiser,2025,1329900,45,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 76,Land Cruiser,2025,1079950,2450,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 300,Land Cruiser,2025,2139900,11250,Automatic,Diesel,Western Cape
+Toyota Land Cruiser 79,Land Cruiser,2025,1599990,13,Manual,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2025,1869900,10400,Manual,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2023,1149900,98575,Manual,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2022,999950,32386,Manual,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2020,799000,184760,Manual,Diesel,Gauteng
+Toyota Land Cruiser 76,Land Cruiser,2025,1299950,100,Automatic,Diesel,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2022,949900,148500,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2019,1199900,69900,Manual,Diesel,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2024,1299000,16500,Automatic,Diesel,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2021,899800,51365,Automatic,Petrol,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2023,1299000,80000,Manual,Unknown,Western Cape
+Toyota Land Cruiser 79,Land Cruiser,2025,997600,0,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 300,Land Cruiser,2023,1669950,29407,Automatic,Petrol,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2025,989000,56000,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 300,Land Cruiser,2025,2099900,13000,Automatic,Diesel,Mpumalanga
+Toyota Land Cruiser 79,Land Cruiser,2025,1097400,5,Automatic,Diesel,North West
+Toyota Land Cruiser Prado,Land Cruiser,2021,909900,106785,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2020,699900,178850,Manual,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2025,1352900,9241,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 200,Land Cruiser,2019,999900,145230,Automatic,Diesel,Mpumalanga
+Toyota Land Cruiser 79,Land Cruiser,2023,1339990,41600,Manual,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2016,899900,119600,Manual,Diesel,Mpumalanga
+Toyota Land Cruiser 300,Land Cruiser,2023,1899900,20621,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 200,Land Cruiser,2019,999900,161000,Automatic,Diesel,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2023,1099900,69500,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2024,1374900,53500,Manual,Diesel,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2020,849900,96907,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2025,2199900,550,Manual,Diesel,Gauteng
+Toyota Land Cruiser 200,Land Cruiser,2016,1249900,119704,Automatic,Diesel,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2023,1029950,78516,Automatic,Diesel,North West
+Toyota Land Cruiser Prado,Land Cruiser,2023,999900,86000,Automatic,Diesel,Limpopo
+Toyota Land Cruiser 200,Land Cruiser,2016,899900,175216,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 76,Land Cruiser,2025,1399990,80,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2022,659500,33016,Manual,Petrol,Western Cape
+Toyota Land Cruiser Prado,Land Cruiser,2020,899950,78000,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2023,1599990,7000,Manual,Diesel,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2022,949900,62000,Automatic,Diesel,Limpopo
+Toyota Land Cruiser Prado,Land Cruiser,2022,979950,96702,Automatic,Diesel,Mpumalanga
+Toyota Land Cruiser Prado,Land Cruiser,2023,1129900,45388,Automatic,Diesel,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2022,939900,109097,Automatic,Diesel,Western Cape
+Toyota Land Cruiser 79,Land Cruiser,2016,549900,135000,Manual,Petrol,Gauteng
+Toyota Land Cruiser Prado,Land Cruiser,2017,659950,150000,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 76,Land Cruiser,2023,1119900,32153,Manual,Diesel,
+Toyota Land Cruiser 300,Land Cruiser,2025,2129900,9800,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2022,894900,119563,Manual,Diesel,Gauteng
+Toyota Land Cruiser 79,Land Cruiser,2024,1269990,22715,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 200,Land Cruiser,2016,829900,261600,Automatic,Diesel,Mpumalanga
+Toyota Land Cruiser 79,Land Cruiser,2025,1359900,4000,Automatic,Diesel,Gauteng
+Toyota Land Cruiser 300,Land Cruiser,2022,1649950,50552,Automatic,Petrol,Gauteng
+Toyota Coaster,Other,2024,1150000,77500,Automatic,Diesel,Gauteng
+Toyota Aygo,Other,2016,139900,58000,Manual,Petrol,Western Cape
+Toyota FJ Cruiser,Other,2021,849900,36979,Automatic,Petrol,Gauteng
+Toyota Aygo,Other,2016,117900,120698,Manual,Petrol,Gauteng
+Toyota Coaster,Other,2024,1058800,45623,Automatic,Diesel,Gauteng
+Toyota Coaster,Other,2023,1089950,87462,Automatic,Diesel,Gauteng
+Toyota Coaster,Other,2025,1195600,5,Automatic,Diesel,Western Cape
+Toyota Aygo,Other,2018,139995,68000,Manual,Petrol,Western Cape
+Toyota Auris,Other,2016,179500,153000,Manual,Petrol,Gauteng
+Toyota Dyna,Other,2018,299900,242867,Manual,Diesel,Gauteng
+Toyota Quantum,Quantum,2023,589950,81398,Manual,Diesel,Mpumalanga
+Toyota Quantum,Quantum,2024,659995,46645,Manual,Diesel,Western Cape
+Toyota Quantum,Quantum,2025,659900,7757,Manual,Diesel,Eastern Cape
+Toyota Quantum,Quantum,2021,409900,266330,Manual,Diesel,Western Cape
+Toyota Quantum,Quantum,2023,999995,8000,Automatic,Diesel,Gauteng
+Toyota Quantum,Quantum,2019,349990,144977,Manual,Diesel,Western Cape
+Toyota Quantum,Quantum,2024,639900,47973,Manual,Diesel,Gauteng
+Toyota Quantum,Quantum,2025,619900,13929,Manual,Diesel,Eastern Cape
+Toyota Quantum,Quantum,2020,399900,195500,Manual,Diesel,Western Cape
+Toyota Quantum,Quantum,2025,649800,8380,Manual,Diesel,Gauteng
+Toyota Quantum,Quantum,2025,859900,4500,Manual,Diesel,Gauteng
+Toyota Quantum,Quantum,2025,539900,4781,Manual,Diesel,Gauteng
+Toyota Quantum,Quantum,2024,639900,46211,Manual,Diesel,Gauteng
+Toyota Quantum,Quantum,2019,364900,99688,Manual,Diesel,Gauteng
+Toyota RAV4,Rav4,2020,289900,183000,Automatic,Petrol,Mpumalanga
+Toyota RAV4,Rav4,2024,589900,8437,Automatic,Petrol,Gauteng
+Toyota RAV4,Rav4,2019,349995,104883,Automatic,Petrol,Gauteng
+Toyota RAV4,Rav4,2019,279995,117300,Manual,Petrol,
+Toyota RAV4,Rav4,2017,259995,188000,Automatic,Petrol,Western Cape
+Toyota RAV4,Rav4,2019,345000,107000,Automatic,Petrol,Western Cape
+Toyota RAV4,Rav4,2021,409900,62000,Automatic,Petrol,
+Toyota RAV4,Rav4,2020,409500,71000,Automatic,Petrol,Gauteng
+Toyota RAV4,Rav4,2018,329900,39339,Automatic,Petrol,Gauteng
+Toyota RAV4,Rav4,2021,399900,104500,Automatic,Petrol,Gauteng
+Toyota RAV4,Rav4,2021,329900,123000,Automatic,Petrol,Gauteng
+Toyota RAV4,Rav4,2020,399900,37992,Automatic,Petrol,Gauteng
+Toyota RAV4,Rav4,2020,419900,75836,Automatic,Petrol,Western Cape
+Toyota RAV4,Rav4,2023,529850,47871,Automatic,Petrol,Gauteng
+Toyota RAV4,Rav4,2025,834200,0,Automatic,Petrol,Gauteng
+Toyota RAV4,Rav4,2017,230000,155000,Automatic,Petrol,Gauteng
+Toyota Rumion,Rumion,2022,289990,177000,Manual,Petrol,Durban
+Toyota Rumion,Rumion,2025,369995,10,Automatic,Petrol,Gauteng
+Toyota Rumion,Rumion,2022,279990,100033,Manual,Petrol,Durban
+Toyota Rumion,Rumion,2022,299990,167000,Manual,Petrol,
+Toyota Rumion,Rumion,2023,329950,148500,Automatic,Petrol,Gauteng
+Toyota Rumion,Rumion,2025,349995,10,Manual,Petrol,Gauteng
+Toyota Rumion,Rumion,2023,319900,82100,Automatic,Petrol,Gauteng
+Toyota Rumion,Rumion,2022,239999,120000,Manual,Petrol,Durban
+Toyota Rumion,Rumion,2025,399900,0,Automatic,Petrol,Gauteng
+Toyota Rumion,Rumion,2023,329950,36000,Manual,Petrol,Gauteng
+Toyota Rumion,Rumion,2023,359990,83030,Automatic,Petrol,Gauteng
+Toyota Rush,Rush,2018,239900,79300,Manual,Petrol,Western Cape
+Toyota Rush,Rush,2019,219990,123093,Automatic,Petrol,Durban
+Toyota Rush,Rush,2020,269900,68000,Manual,Petrol,Gauteng
+Toyota Rush,Rush,2020,249900,121500,Manual,Petrol,Gauteng
+Toyota Rush,Rush,2018,196900,106487,Manual,Petrol,Mpumalanga
+Toyota Starlet,Starlet,2024,220400,30291,Manual,Petrol,
+Toyota Starlet,Starlet,2025,268299,1,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2024,239900,10500,Manual,Petrol,Mpumalanga
+Toyota Starlet,Starlet,2021,189900,82023,Manual,Petrol,Western Cape
+Toyota Starlet,Starlet,2025,239900,15638,Manual,Petrol,Western Cape
+Toyota Starlet,Starlet,2025,234900,26979,Manual,Petrol,
+Toyota Starlet,Starlet,2023,249900,7408,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2025,284900,0,Automatic,Petrol,Gauteng
+Toyota Starlet,Starlet,2022,197900,72311,Automatic,Petrol,Gauteng
+Toyota Starlet,Starlet,2025,237900,20890,Manual,Petrol,Free State
+Toyota Starlet,Starlet,2025,275899,0,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2025,268300,0,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2023,245000,54254,Automatic,Petrol,Western Cape
+Toyota Starlet,Starlet,2023,259900,44802,Automatic,Petrol,Gauteng
+Toyota Starlet,Starlet,2025,238400,20465,Manual,Petrol,
+Toyota Starlet,Starlet,2024,249900,30068,Automatic,Petrol,Free State
+Toyota Starlet,Starlet,2024,216900,36723,Manual,Petrol,
+Toyota Starlet,Starlet,2024,219900,31510,Manual,Petrol,
+Toyota Starlet,Starlet,2021,219900,59909,Automatic,Petrol,Gauteng
+Toyota Starlet,Starlet,2025,234900,27179,Manual,Petrol,
+Toyota Starlet,Starlet,2025,269900,17000,Automatic,Petrol,Gauteng
+Toyota Starlet,Starlet,2022,219950,134000,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2025,237400,21568,Manual,Petrol,Free State
+Toyota Starlet,Starlet,2021,189900,54500,Manual,Petrol,Western Cape
+Toyota Starlet,Starlet,2022,209900,43766,Automatic,Petrol,Western Cape
+Toyota Starlet,Starlet,2024,234950,51641,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2025,270900,50,Manual,Petrol,
+Toyota Starlet,Starlet,2022,159990,110000,Manual,Petrol,Durban
+Toyota Starlet Cross,Starlet,2024,283900,18933,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2025,269900,4258,Automatic,Petrol,Eastern Cape
+Toyota Starlet,Starlet,2025,279900,3000,Automatic,Petrol,Gauteng
+Toyota Starlet,Starlet,2021,229900,79700,Automatic,Petrol,Mpumalanga
+Toyota Starlet,Starlet,2024,259000,17272,Automatic,Petrol,Western Cape
+Toyota Starlet,Starlet,2025,237900,21051,Manual,Petrol,Free State
+Toyota Starlet,Starlet,2023,219990,38647,Automatic,Petrol,Durban
+Toyota Starlet,Starlet,2025,234900,27130,Manual,Petrol,Free State
+Toyota Starlet,Starlet,2024,247400,28500,Automatic,Petrol,Eastern Cape
+Toyota Starlet,Starlet,2025,269950,1500,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2022,155000,75555,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2023,259900,43849,Automatic,Petrol,Gauteng
+Toyota Starlet,Starlet,2024,248900,25668,Automatic,Petrol,Western Cape
+Toyota Starlet,Starlet,2024,234950,47917,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2021,185000,63000,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2025,269900,12086,Automatic,Petrol,Eastern Cape
+Toyota Starlet,Starlet,2024,239900,4000,Manual,Petrol,Mpumalanga
+Toyota Starlet Cross,Starlet,2025,340285,16148,Manual,Petrol,Gauteng
+Toyota Starlet Cross,Starlet,2025,289499,16334,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2022,199900,92247,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2025,233900,29461,Manual,Petrol,Free State
+Toyota Starlet,Starlet,2025,220000,2600,Automatic,Petrol,Gauteng
+Toyota Starlet,Starlet,2024,228900,13022,Manual,Petrol,
+Toyota Starlet,Starlet,2024,234950,48709,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2025,279900,5000,Automatic,Petrol,Gauteng
+Toyota Starlet,Starlet,2022,229900,25380,Manual,Petrol,Western Cape
+Toyota Starlet,Starlet,2024,219900,33590,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2022,187880,71188,Manual,Petrol,Durban
+Toyota Starlet,Starlet,2024,224400,21865,Manual,Petrol,
+Toyota Starlet Cross,Starlet,2025,329990,16500,Automatic,Petrol,Durban
+Toyota Starlet,Starlet,2025,275900,1500,Automatic,Petrol,Gauteng
+Toyota Starlet,Starlet,2024,248950,31661,Automatic,Petrol,Gauteng
+Toyota Starlet Cross,Starlet,2025,328900,8,Automatic,Petrol,Gauteng
+Toyota Starlet,Starlet,2025,238400,19963,Manual,Petrol,
+Toyota Starlet Cross,Starlet,2025,330000,15628,Automatic,Petrol,Gauteng
+Toyota Starlet,Starlet,2025,267900,950,Manual,Petrol,
+Toyota Starlet,Starlet,2023,225900,72000,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2025,237400,22249,Manual,Petrol,Free State
+Toyota Starlet,Starlet,2023,219900,42000,Manual,Petrol,Gauteng
+Toyota Starlet Cross,Starlet,2025,289900,14174,Manual,Petrol,Free State
+Toyota Starlet,Starlet,2024,218400,34128,Manual,Petrol,Western Cape
+Toyota Starlet,Starlet,2024,279900,12850,Automatic,Petrol,Northern Cape
+Toyota Starlet,Starlet,2025,275900,0,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2025,297899,0,Automatic,Petrol,Gauteng
+Toyota Starlet Cross,Starlet,2024,319900,30000,Automatic,Petrol,Limpopo
+Toyota Starlet Cross,Starlet,2025,335800,0,Automatic,Petrol,Gauteng
+Toyota Starlet Cross,Starlet,2025,299899,9553,Manual,Petrol,Western Cape
+Toyota Starlet,Starlet,2024,226950,34300,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2024,234950,48119,Manual,Petrol,Gauteng
+Toyota Starlet,Starlet,2022,196900,47412,Manual,Petrol,Gauteng
+Toyota Urban Cruiser,Urban Cruiser,2022,274500,94100,Automatic,Petrol,Eastern Cape
+Toyota Urban Cruiser,Urban Cruiser,2021,269900,49040,Automatic,Petrol,Gauteng
+Toyota Urban Cruiser,Urban Cruiser,2022,279990,74000,Manual,Petrol,Durban
+Toyota Urban Cruiser,Urban Cruiser,2024,299900,40603,Manual,Petrol,Western Cape
+Toyota Urban Cruiser,Urban Cruiser,2022,260900,28347,Automatic,Petrol,Gauteng
+Toyota Urban Cruiser,Urban Cruiser,2025,342700,0,Manual,Petrol,Gauteng
+Toyota Urban Cruiser,Urban Cruiser,2021,219900,203000,Manual,Petrol,North West
+Toyota Urban Cruiser,Urban Cruiser,2022,249900,101958,Automatic,Petrol,Western Cape
+Toyota Urban Cruiser,Urban Cruiser,2021,259900,75000,Manual,Petrol,North West
+Toyota Urban Cruiser,Urban Cruiser,2021,259990,37745,Automatic,Petrol,Eastern Cape
+Toyota Urban Cruiser,Urban Cruiser,2022,279900,55304,Automatic,Petrol,Western Cape
+Toyota Urban Cruiser,Urban Cruiser,2021,229950,110200,Manual,Petrol,Gauteng
+Toyota Urban Cruiser,Urban Cruiser,2021,229000,47851,Automatic,Petrol,Gauteng
+Toyota Urban Cruiser,Urban Cruiser,2022,283900,13813,Automatic,Petrol,Western Cape
+Toyota Urban Cruiser,Urban Cruiser,2024,309900,4590,Manual,Petrol,
+Toyota Urban Cruiser,Urban Cruiser,2022,269995,107507,Automatic,Petrol,Mpumalanga
+Toyota Urban Cruiser,Urban Cruiser,2022,239990,37000,Manual,Petrol,Durban
+Toyota Urban Cruiser,Urban Cruiser,2024,234900,96803,Manual,Petrol,Gauteng
+Toyota Urban Cruiser,Urban Cruiser,2022,199950,83900,Manual,Petrol,Gauteng
+Toyota Urban Cruiser,Urban Cruiser,2021,239000,88000,Automatic,Petrol,Limpopo
+Toyota Urban Cruiser,Urban Cruiser,2021,179995,181000,Manual,Petrol,Western Cape
+Toyota Urban Cruiser,Urban Cruiser,2021,249950,92643,Automatic,Petrol,Gauteng
+Toyota Vitz,Vitz,2025,169295,5,Manual,Petrol,Western Cape
+Toyota Vitz,Vitz,2025,140000,74000,Manual,Petrol,Gauteng
+Toyota Yaris,Yaris,2016,182900,29517,Automatic,Petrol,Western Cape
+Toyota Yaris,Yaris,2018,169900,178000,Automatic,Petrol,Gauteng
+Toyota Yaris,Yaris,2019,189000,127000,Manual,Petrol,Gauteng
+Toyota Yaris,Yaris,2019,259900,87600,Automatic,Petrol,Western Cape
+Toyota Yaris,Yaris,2016,149900,135500,Manual,Petrol,Western Cape
+Toyota Yaris,Yaris,2019,209990,82856,Automatic,Petrol,
+Toyota Yaris,Yaris,2019,239900,39900,Automatic,Petrol,Eastern Cape
+Toyota Yaris,Yaris,2018,179990,111057,Manual,Petrol,Durban
+Toyota Yaris,Yaris,2019,219900,94470,Automatic,Petrol,Gauteng
+Toyota Yaris,Yaris,2018,179900,202000,Manual,Petrol,North West

@@ -1,0 +1,1792 @@
+[
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Urban Cruiser 202,294,100 km",
+    "output": "The estimated price is R 274,500"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Urban Cruiser 202,294,100 km",
+    "output": "The estimated price is R 274,500"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Land Cruiser 79 2,019,193,000 km",
+    "output": "The estimated price is R 629,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Land Cruiser 79 2,019,193,000 km",
+    "output": "The estimated price is R 629,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Hilux 202,373,300 km",
+    "output": "The estimated price is R 709,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Hilux 202,373,300 km",
+    "output": "The estimated price is R 709,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Land Cruiser Prado 2,022,109,097 km",
+    "output": "The estimated price is R 939,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Land Cruiser Prado 2,022,109,097 km",
+    "output": "The estimated price is R 939,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota Hilux 2,017,174,251 km",
+    "output": "The estimated price is R 234,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota Hilux 2,017,174,251 km",
+    "output": "The estimated price is R 234,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Vitz 202,574,000 km",
+    "output": "The estimated price is R 140,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Vitz 202,574,000 km",
+    "output": "The estimated price is R 140,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Hilux 3,899,902,020,134,774 km",
+    "output": "The estimated price is R 4"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Hilux 3,899,902,020,134,774 km",
+    "output": "The estimated price is R 4"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Hilux 2,018,125,142 km",
+    "output": "The estimated price is R 289,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Hilux 2,018,125,142 km",
+    "output": "The estimated price is R 289,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Hilux 202,455,004 km",
+    "output": "The estimated price is R 4"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Hilux 202,455,004 km",
+    "output": "The estimated price is R 4"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Hilux 202,444,838 km",
+    "output": "The estimated price is R 4"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Hilux 202,444,838 km",
+    "output": "The estimated price is R 4"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Rumion 202,510 km",
+    "output": "The estimated price is R 369,995"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Rumion 202,510 km",
+    "output": "The estimated price is R 369,995"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Etios 87,000,201,695,000 km",
+    "output": "The estimated price is R 87,000,201,695,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Etios 87,000,201,695,000 km",
+    "output": "The estimated price is R 87,000,201,695,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Etios 202,092,433 km",
+    "output": "The estimated price is R 169,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Etios 202,092,433 km",
+    "output": "The estimated price is R 169,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Hilux 202,280,413 km",
+    "output": "The estimated price is R 309,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Hilux 202,280,413 km",
+    "output": "The estimated price is R 309,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Fortuner 2,023,100,460 km",
+    "output": "The estimated price is R 529,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Fortuner 2,023,100,460 km",
+    "output": "The estimated price is R 529,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Hilux 202,364,404 km",
+    "output": "The estimated price is R 729,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Hilux 202,364,404 km",
+    "output": "The estimated price is R 729,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Hilux 2,023,121,453 km",
+    "output": "The estimated price is R 679,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Hilux 2,023,121,453 km",
+    "output": "The estimated price is R 679,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Fortuner 2,021,130,213 km",
+    "output": "The estimated price is R 499,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Fortuner 2,021,130,213 km",
+    "output": "The estimated price is R 499,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Rumion 202,510 km",
+    "output": "The estimated price is R 349,995"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Rumion 202,510 km",
+    "output": "The estimated price is R 349,995"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Corolla Quest 202,144,014 km",
+    "output": "The estimated price is R 259,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Corolla Quest 202,144,014 km",
+    "output": "The estimated price is R 259,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Hilux 2,018,170,292 km",
+    "output": "The estimated price is R 519,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Hilux 2,018,170,292 km",
+    "output": "The estimated price is R 519,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 20,251 km",
+    "output": "The estimated price is R 268,299"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 20,251 km",
+    "output": "The estimated price is R 268,299"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 20,251 km",
+    "output": "The estimated price is R 268,299"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 20,251 km",
+    "output": "The estimated price is R 268,299"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Starlet 202,434,128 km",
+    "output": "The estimated price is R 218,400"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Starlet 202,434,128 km",
+    "output": "The estimated price is R 218,400"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Hilux 2,021,103,699 km",
+    "output": "The estimated price is R 259,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Hilux 2,021,103,699 km",
+    "output": "The estimated price is R 259,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Cross 202,431,353 km",
+    "output": "The estimated price is R 399,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Cross 202,431,353 km",
+    "output": "The estimated price is R 399,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,250 km",
+    "output": "The estimated price is R 452,200"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,250 km",
+    "output": "The estimated price is R 452,200"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,250 km",
+    "output": "The estimated price is R 452,200"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,250 km",
+    "output": "The estimated price is R 452,200"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,250 km",
+    "output": "The estimated price is R 452,200"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,250 km",
+    "output": "The estimated price is R 452,200"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,250 km",
+    "output": "The estimated price is R 452,200"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,250 km",
+    "output": "The estimated price is R 452,200"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,250 km",
+    "output": "The estimated price is R 452,200"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,250 km",
+    "output": "The estimated price is R 452,200"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,250 km",
+    "output": "The estimated price is R 494,400"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,250 km",
+    "output": "The estimated price is R 494,400"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Corolla Quest 2,018,128,308 km",
+    "output": "The estimated price is R 169,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Corolla Quest 2,018,128,308 km",
+    "output": "The estimated price is R 169,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Hilux 202,411,000 km",
+    "output": "The estimated price is R 650,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Hilux 202,411,000 km",
+    "output": "The estimated price is R 650,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 20,250 km",
+    "output": "The estimated price is R 297,899"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 20,250 km",
+    "output": "The estimated price is R 297,899"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 20,250 km",
+    "output": "The estimated price is R 297,899"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 20,250 km",
+    "output": "The estimated price is R 297,899"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Etios 2,018,101,237 km",
+    "output": "The estimated price is R 135,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Etios 2,018,101,237 km",
+    "output": "The estimated price is R 135,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Starlet 202,425,668 km",
+    "output": "The estimated price is R 248,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Starlet 202,425,668 km",
+    "output": "The estimated price is R 248,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Hilux 2,016,237,500 km",
+    "output": "The estimated price is R 389,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Hilux 2,016,237,500 km",
+    "output": "The estimated price is R 389,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Land Cruiser 76 202,332,153 km",
+    "output": "The estimated price is R 1,119,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Land Cruiser 76 202,332,153 km",
+    "output": "The estimated price is R 1,119,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 20,250 km",
+    "output": "The estimated price is R 372,200"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 20,250 km",
+    "output": "The estimated price is R 372,200"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 20,250 km",
+    "output": "The estimated price is R 372,200"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 20,250 km",
+    "output": "The estimated price is R 372,200"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Fortuner 20,250 km",
+    "output": "The estimated price is R 999,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Fortuner 20,250 km",
+    "output": "The estimated price is R 999,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 20,250 km",
+    "output": "The estimated price is R 297,899"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 20,250 km",
+    "output": "The estimated price is R 297,899"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 20,250 km",
+    "output": "The estimated price is R 885,700"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 20,250 km",
+    "output": "The estimated price is R 885,700"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 20,250 km",
+    "output": "The estimated price is R 284,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 20,250 km",
+    "output": "The estimated price is R 284,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Land Cruiser 79 20,250 km",
+    "output": "The estimated price is R 997,600"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Land Cruiser 79 20,250 km",
+    "output": "The estimated price is R 997,600"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 20,250 km",
+    "output": "The estimated price is R 417,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 20,250 km",
+    "output": "The estimated price is R 417,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Fortuner 20,250 km",
+    "output": "The estimated price is R 826,400"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Fortuner 20,250 km",
+    "output": "The estimated price is R 826,400"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Land Cruiser Prado 202,516,600 km",
+    "output": "The estimated price is R 1,229,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Land Cruiser Prado 202,516,600 km",
+    "output": "The estimated price is R 1,229,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Hilux 2,016,358,058 km",
+    "output": "The estimated price is R 349,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Hilux 2,016,358,058 km",
+    "output": "The estimated price is R 349,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Land Cruiser 79 2,025,500 km",
+    "output": "The estimated price is R 1,359,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Land Cruiser 79 2,025,500 km",
+    "output": "The estimated price is R 1,359,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota Etios 159,950,201,773,650 km",
+    "output": "The estimated price is R 159,950,201,773,650"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota Etios 159,950,201,773,650 km",
+    "output": "The estimated price is R 159,950,201,773,650"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Land Cruiser Prado 2,021,106,785 km",
+    "output": "The estimated price is R 909,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Land Cruiser Prado 2,021,106,785 km",
+    "output": "The estimated price is R 909,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Fortuner 202,528,707 km",
+    "output": "The estimated price is R 699,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Fortuner 202,528,707 km",
+    "output": "The estimated price is R 699,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Hilux 201,964,091 km",
+    "output": "The estimated price is R 429,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Hilux 201,964,091 km",
+    "output": "The estimated price is R 429,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Fortuner 202,520,855 km",
+    "output": "The estimated price is R 879,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Fortuner 202,520,855 km",
+    "output": "The estimated price is R 879,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Fortuner 202,363,568 km",
+    "output": "The estimated price is R 669,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Fortuner 202,363,568 km",
+    "output": "The estimated price is R 669,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Fortuner 201,982,808 km",
+    "output": "The estimated price is R 499,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Fortuner 201,982,808 km",
+    "output": "The estimated price is R 499,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Land Cruiser Prado 202,449,852 km",
+    "output": "The estimated price is R 2"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Land Cruiser Prado 202,449,852 km",
+    "output": "The estimated price is R 2"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Land Cruiser 300 202,511,250 km",
+    "output": "The estimated price is R 2,139,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Land Cruiser 300 202,511,250 km",
+    "output": "The estimated price is R 2,139,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Fortuner 202,527,100 km",
+    "output": "The estimated price is R 669,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Fortuner 202,527,100 km",
+    "output": "The estimated price is R 669,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota RAV4 2,020,183,000 km",
+    "output": "The estimated price is R 289,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota RAV4 2,020,183,000 km",
+    "output": "The estimated price is R 289,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Hilux 2,020,165,000 km",
+    "output": "The estimated price is R 399,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Hilux 2,020,165,000 km",
+    "output": "The estimated price is R 399,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Land Cruiser 300 202,513,000 km",
+    "output": "The estimated price is R 2,099,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Land Cruiser 300 202,513,000 km",
+    "output": "The estimated price is R 2,099,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Quest 202,442,938 km",
+    "output": "The estimated price is R 269,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Quest 202,442,938 km",
+    "output": "The estimated price is R 269,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Corolla Quest 2,021,132,000 km",
+    "output": "The estimated price is R 229,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Corolla Quest 2,021,132,000 km",
+    "output": "The estimated price is R 229,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 202,527,179 km",
+    "output": "The estimated price is R 234,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 202,527,179 km",
+    "output": "The estimated price is R 234,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Fortuner 2,018,164,783 km",
+    "output": "The estimated price is R 409,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Fortuner 2,018,164,783 km",
+    "output": "The estimated price is R 409,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Fortuner 202,164,000 km",
+    "output": "The estimated price is R 529,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Fortuner 202,164,000 km",
+    "output": "The estimated price is R 529,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet Cross 202,516,148 km",
+    "output": "The estimated price is R 340,285"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet Cross 202,516,148 km",
+    "output": "The estimated price is R 340,285"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 20,254,258 km",
+    "output": "The estimated price is R 269,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 20,254,258 km",
+    "output": "The estimated price is R 269,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 202,512,086 km",
+    "output": "The estimated price is R 269,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 202,512,086 km",
+    "output": "The estimated price is R 269,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Quantum 20,257,757 km",
+    "output": "The estimated price is R 659,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Quantum 20,257,757 km",
+    "output": "The estimated price is R 659,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Hilux 202,257,000 km",
+    "output": "The estimated price is R 439,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Hilux 202,257,000 km",
+    "output": "The estimated price is R 439,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Corolla Cross 202,260,331 km",
+    "output": "The estimated price is R 299,850"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Corolla Cross 202,260,331 km",
+    "output": "The estimated price is R 299,850"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Quantum 202,513,929 km",
+    "output": "The estimated price is R 619,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Quantum 202,513,929 km",
+    "output": "The estimated price is R 619,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 2,025,110 km",
+    "output": "The estimated price is R 359,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 2,025,110 km",
+    "output": "The estimated price is R 359,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 20,259,853 km",
+    "output": "The estimated price is R 819,850"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 20,259,853 km",
+    "output": "The estimated price is R 819,850"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Land Cruiser 300 202,348,500 km",
+    "output": "The estimated price is R 1,859,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Land Cruiser 300 202,348,500 km",
+    "output": "The estimated price is R 1,859,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Hilux 2,019,147,100 km",
+    "output": "The estimated price is R 469,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Hilux 2,019,147,100 km",
+    "output": "The estimated price is R 469,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Fortuner 2,018,127,800 km",
+    "output": "The estimated price is R 424,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Fortuner 2,018,127,800 km",
+    "output": "The estimated price is R 424,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Land Cruiser Prado 202,156,641 km",
+    "output": "The estimated price is R 949,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Land Cruiser Prado 202,156,641 km",
+    "output": "The estimated price is R 949,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Hilux 202,442,094 km",
+    "output": "The estimated price is R 549,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Hilux 202,442,094 km",
+    "output": "The estimated price is R 549,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Corolla Quest 202,166,679 km",
+    "output": "The estimated price is R 229,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Corolla Quest 202,166,679 km",
+    "output": "The estimated price is R 229,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Agya 202,347,000 km",
+    "output": "The estimated price is R 148,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Agya 202,347,000 km",
+    "output": "The estimated price is R 148,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota Hilux 2,017,168,074 km",
+    "output": "The estimated price is R 299,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota Hilux 2,017,168,074 km",
+    "output": "The estimated price is R 299,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota RAV4 20,248,437 km",
+    "output": "The estimated price is R 589,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota RAV4 20,248,437 km",
+    "output": "The estimated price is R 589,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 202,514,891 km",
+    "output": "The estimated price is R 1,080,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 202,514,891 km",
+    "output": "The estimated price is R 1,080,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Starlet 202,159,909 km",
+    "output": "The estimated price is R 219,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Starlet 202,159,909 km",
+    "output": "The estimated price is R 219,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota Etios 2,017,190,000 km",
+    "output": "The estimated price is R 129,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota Etios 2,017,190,000 km",
+    "output": "The estimated price is R 129,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Hilux 202,154,871 km",
+    "output": "The estimated price is R 692,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Hilux 202,154,871 km",
+    "output": "The estimated price is R 692,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Fortuner 202,365,000 km",
+    "output": "The estimated price is R 570,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Fortuner 202,365,000 km",
+    "output": "The estimated price is R 570,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Land Cruiser 200 2,016,175,216 km",
+    "output": "The estimated price is R 899,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Land Cruiser 200 2,016,175,216 km",
+    "output": "The estimated price is R 899,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Aygo 2,016,120,698 km",
+    "output": "The estimated price is R 117,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Aygo 2,016,120,698 km",
+    "output": "The estimated price is R 117,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Hilux 2,018,216,373 km",
+    "output": "The estimated price is R 259,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Hilux 2,018,216,373 km",
+    "output": "The estimated price is R 259,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Hilux 202,398,720 km",
+    "output": "The estimated price is R 549,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Hilux 202,398,720 km",
+    "output": "The estimated price is R 549,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Quantum 202,447,973 km",
+    "output": "The estimated price is R 639,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Quantum 202,447,973 km",
+    "output": "The estimated price is R 639,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Quantum 202,446,211 km",
+    "output": "The estimated price is R 639,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Quantum 202,446,211 km",
+    "output": "The estimated price is R 639,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Land Cruiser 76 202,311,000 km",
+    "output": "The estimated price is R 1,329,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Land Cruiser 76 202,311,000 km",
+    "output": "The estimated price is R 1,329,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Hilux 2,020,134,899 km",
+    "output": "The estimated price is R 379,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Hilux 2,020,134,899 km",
+    "output": "The estimated price is R 379,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Cross 202,419,935 km",
+    "output": "The estimated price is R 369,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Cross 202,419,935 km",
+    "output": "The estimated price is R 369,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Rumion 2,023,148,500 km",
+    "output": "The estimated price is R 329,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Rumion 2,023,148,500 km",
+    "output": "The estimated price is R 329,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Yaris 201,987,600 km",
+    "output": "The estimated price is R 259,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Yaris 201,987,600 km",
+    "output": "The estimated price is R 259,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 202,515,638 km",
+    "output": "The estimated price is R 239,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 202,515,638 km",
+    "output": "The estimated price is R 239,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Corolla Quest 202,352,349 km",
+    "output": "The estimated price is R 249,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Corolla Quest 202,352,349 km",
+    "output": "The estimated price is R 249,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Corolla Cross 202,271,756 km",
+    "output": "The estimated price is R 349,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Corolla Cross 202,271,756 km",
+    "output": "The estimated price is R 349,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet Cross 20,258 km",
+    "output": "The estimated price is R 328,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet Cross 20,258 km",
+    "output": "The estimated price is R 328,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Hilux 2,020,311,728 km",
+    "output": "The estimated price is R 489,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Hilux 2,020,311,728 km",
+    "output": "The estimated price is R 489,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Urban Cruiser 202,440,603 km",
+    "output": "The estimated price is R 299,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Urban Cruiser 202,440,603 km",
+    "output": "The estimated price is R 299,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Fortuner 201,889,600 km",
+    "output": "The estimated price is R 459,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Fortuner 201,889,600 km",
+    "output": "The estimated price is R 459,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,256,359 km",
+    "output": "The estimated price is R 419,899"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,256,359 km",
+    "output": "The estimated price is R 419,899"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Land Cruiser Prado 202,151,365 km",
+    "output": "The estimated price is R 899,800"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Land Cruiser Prado 202,151,365 km",
+    "output": "The estimated price is R 899,800"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Fortuner 2,023,116,000 km",
+    "output": "The estimated price is R 499,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Fortuner 2,023,116,000 km",
+    "output": "The estimated price is R 499,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Corolla Quest 202,112,112 km",
+    "output": "The estimated price is R 234,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Corolla Quest 202,112,112 km",
+    "output": "The estimated price is R 234,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Corolla 202,042,336 km",
+    "output": "The estimated price is R 241,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Corolla 202,042,336 km",
+    "output": "The estimated price is R 241,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Avanza 202,077,022 km",
+    "output": "The estimated price is R 293,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Avanza 202,077,022 km",
+    "output": "The estimated price is R 293,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Fortuner 2,018,123,081 km",
+    "output": "The estimated price is R 411,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Fortuner 2,018,123,081 km",
+    "output": "The estimated price is R 411,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Corolla 2,018,161,360 km",
+    "output": "The estimated price is R 179,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Corolla 2,018,161,360 km",
+    "output": "The estimated price is R 179,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Urban Cruiser 20,244,590 km",
+    "output": "The estimated price is R 309,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Urban Cruiser 20,244,590 km",
+    "output": "The estimated price is R 309,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Fortuner 2,018,132,500 km",
+    "output": "The estimated price is R 414,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Fortuner 2,018,132,500 km",
+    "output": "The estimated price is R 414,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Aygo 201,658,000 km",
+    "output": "The estimated price is R 139,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Aygo 201,658,000 km",
+    "output": "The estimated price is R 139,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota C-HR 20,205,741 km",
+    "output": "The estimated price is R 1"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota C-HR 20,205,741 km",
+    "output": "The estimated price is R 1"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Hilux 2,020,144,341 km",
+    "output": "The estimated price is R 479,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2020 Toyota Hilux 2,020,144,341 km",
+    "output": "The estimated price is R 479,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Cross 202,435,811 km",
+    "output": "The estimated price is R 359,800"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Cross 202,435,811 km",
+    "output": "The estimated price is R 359,800"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Corolla Cross 202,341,200 km",
+    "output": "The estimated price is R 359,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Corolla Cross 202,341,200 km",
+    "output": "The estimated price is R 359,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Corolla Quest 202,163,270 km",
+    "output": "The estimated price is R 189,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Corolla Quest 202,163,270 km",
+    "output": "The estimated price is R 189,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Hilux 2,016,146,750 km",
+    "output": "The estimated price is R 479,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Hilux 2,016,146,750 km",
+    "output": "The estimated price is R 479,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota Hilux 2,017,245,500 km",
+    "output": "The estimated price is R 349,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota Hilux 2,017,245,500 km",
+    "output": "The estimated price is R 349,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Land Cruiser Prado 202,518,000 km",
+    "output": "The estimated price is R 2"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Land Cruiser Prado 202,518,000 km",
+    "output": "The estimated price is R 2"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Hilux 2,021,134,133 km",
+    "output": "The estimated price is R 469,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Hilux 2,021,134,133 km",
+    "output": "The estimated price is R 469,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota Hilux 2,017,105,700 km",
+    "output": "The estimated price is R 479,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota Hilux 2,017,105,700 km",
+    "output": "The estimated price is R 479,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 202,510 km",
+    "output": "The estimated price is R 619,995"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Hilux 202,510 km",
+    "output": "The estimated price is R 619,995"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Etios 202,170,000 km",
+    "output": "The estimated price is R 124,999"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Etios 202,170,000 km",
+    "output": "The estimated price is R 124,999"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Fortuner 3,499,992,016,302,000 km",
+    "output": "The estimated price is R 3,499,992,016,302,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Fortuner 3,499,992,016,302,000 km",
+    "output": "The estimated price is R 3,499,992,016,302,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,257,900 km",
+    "output": "The estimated price is R 379,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 20,257,900 km",
+    "output": "The estimated price is R 379,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Starlet 202,182,023 km",
+    "output": "The estimated price is R 189,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Starlet 202,182,023 km",
+    "output": "The estimated price is R 189,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Cross 202,422,942 km",
+    "output": "The estimated price is R 361,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Cross 202,422,942 km",
+    "output": "The estimated price is R 361,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Hilux 2,019,140,948 km",
+    "output": "The estimated price is R 449,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Hilux 2,019,140,948 km",
+    "output": "The estimated price is R 449,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Corolla Cross 202,233,500 km",
+    "output": "The estimated price is R 399,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Corolla Cross 202,233,500 km",
+    "output": "The estimated price is R 399,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Rumion 202,336,000 km",
+    "output": "The estimated price is R 329,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Rumion 202,336,000 km",
+    "output": "The estimated price is R 329,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Land Cruiser 79 20,254,000 km",
+    "output": "The estimated price is R 1,359,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Land Cruiser 79 20,254,000 km",
+    "output": "The estimated price is R 1,359,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Avanza 202,198,000 km",
+    "output": "The estimated price is R 269,999"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Avanza 202,198,000 km",
+    "output": "The estimated price is R 269,999"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Fortuner 202,160,200 km",
+    "output": "The estimated price is R 509,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Fortuner 202,160,200 km",
+    "output": "The estimated price is R 509,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Corolla 2,022,112,657 km",
+    "output": "The estimated price is R 219,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Corolla 2,022,112,657 km",
+    "output": "The estimated price is R 219,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Hilux 202,330,556 km",
+    "output": "The estimated price is R 579,800"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Hilux 202,330,556 km",
+    "output": "The estimated price is R 579,800"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Quantum 20,258,380 km",
+    "output": "The estimated price is R 649,800"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Quantum 20,258,380 km",
+    "output": "The estimated price is R 649,800"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota Fortuner 2,017,168,852 km",
+    "output": "The estimated price is R 359,800"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota Fortuner 2,017,168,852 km",
+    "output": "The estimated price is R 359,800"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Agya 202,215,000 km",
+    "output": "The estimated price is R 179,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Agya 202,215,000 km",
+    "output": "The estimated price is R 179,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Fortuner 202,343,000 km",
+    "output": "The estimated price is R 689,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2023 Toyota Fortuner 202,343,000 km",
+    "output": "The estimated price is R 689,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Etios 2,016,149,872 km",
+    "output": "The estimated price is R 96,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Etios 2,016,149,872 km",
+    "output": "The estimated price is R 96,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Fortuner 201,845,691 km",
+    "output": "The estimated price is R 483,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Fortuner 201,845,691 km",
+    "output": "The estimated price is R 483,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota RAV4 201,839,339 km",
+    "output": "The estimated price is R 329,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota RAV4 201,839,339 km",
+    "output": "The estimated price is R 329,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Hilux 202,475,682 km",
+    "output": "The estimated price is R 629,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Hilux 202,475,682 km",
+    "output": "The estimated price is R 629,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Fortuner 202,511,771 km",
+    "output": "The estimated price is R 899,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Fortuner 202,511,771 km",
+    "output": "The estimated price is R 899,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota C-HR 2,017,229,000 km",
+    "output": "The estimated price is R 1"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2017 Toyota C-HR 2,017,229,000 km",
+    "output": "The estimated price is R 1"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Corolla Cross 202,189,245 km",
+    "output": "The estimated price is R 279,995"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Corolla Cross 202,189,245 km",
+    "output": "The estimated price is R 279,995"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Hilux 201,898,200 km",
+    "output": "The estimated price is R 479,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2018 Toyota Hilux 201,898,200 km",
+    "output": "The estimated price is R 479,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Etios 2,019,141,341 km",
+    "output": "The estimated price is R 159,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Etios 2,019,141,341 km",
+    "output": "The estimated price is R 159,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Cross 202,431,226 km",
+    "output": "The estimated price is R 389,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Cross 202,431,226 km",
+    "output": "The estimated price is R 389,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Starlet 202,275,555 km",
+    "output": "The estimated price is R 155,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Starlet 202,275,555 km",
+    "output": "The estimated price is R 155,000"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Corolla Cross 202,244,380 km",
+    "output": "The estimated price is R 349,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Corolla Cross 202,244,380 km",
+    "output": "The estimated price is R 349,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Hilux 202,232,000 km",
+    "output": "The estimated price is R 749,995"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2022 Toyota Hilux 202,232,000 km",
+    "output": "The estimated price is R 749,995"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Hilux 202,143,283 km",
+    "output": "The estimated price is R 289,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Hilux 202,143,283 km",
+    "output": "The estimated price is R 289,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Fortuner 201,683,000 km",
+    "output": "The estimated price is R 399,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Fortuner 201,683,000 km",
+    "output": "The estimated price is R 399,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Fortuner 2,016,164,000 km",
+    "output": "The estimated price is R 349,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Fortuner 2,016,164,000 km",
+    "output": "The estimated price is R 349,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Hilux 2,021,221,250 km",
+    "output": "The estimated price is R 299,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Hilux 2,021,221,250 km",
+    "output": "The estimated price is R 299,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 2,025,500 km",
+    "output": "The estimated price is R 399,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Corolla Cross 2,025,500 km",
+    "output": "The estimated price is R 399,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Hilux 2,016,136,700 km",
+    "output": "The estimated price is R 439,899"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2016 Toyota Hilux 2,016,136,700 km",
+    "output": "The estimated price is R 439,899"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Hilux 2,019,152,382 km",
+    "output": "The estimated price is R 359,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2019 Toyota Hilux 2,019,152,382 km",
+    "output": "The estimated price is R 359,990"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Cross 202,431,800 km",
+    "output": "The estimated price is R 339,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Cross 202,431,800 km",
+    "output": "The estimated price is R 339,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Starlet 202,448,119 km",
+    "output": "The estimated price is R 234,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Starlet 202,448,119 km",
+    "output": "The estimated price is R 234,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Starlet 202,448,709 km",
+    "output": "The estimated price is R 234,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Starlet 202,448,709 km",
+    "output": "The estimated price is R 234,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Cross 202,421,854 km",
+    "output": "The estimated price is R 449,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Corolla Cross 202,421,854 km",
+    "output": "The estimated price is R 449,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Starlet 202,451,641 km",
+    "output": "The estimated price is R 234,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Starlet 202,451,641 km",
+    "output": "The estimated price is R 234,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Starlet 202,447,917 km",
+    "output": "The estimated price is R 234,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Starlet 202,447,917 km",
+    "output": "The estimated price is R 234,950"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Corolla Cross 202,146,618 km",
+    "output": "The estimated price is R 299,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2021 Toyota Corolla Cross 202,146,618 km",
+    "output": "The estimated price is R 299,900"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 202,520,465 km",
+    "output": "The estimated price is R 238,400"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2025 Toyota Starlet 202,520,465 km",
+    "output": "The estimated price is R 238,400"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Fortuner 202,446,371 km",
+    "output": "The estimated price is R 625,400"
+  },
+  {
+    "instruction": "Predict the price of this Toyota car.",
+    "input": "2024 Toyota Fortuner 202,446,371 km",
+    "output": "The estimated price is R 625,400"
+  }
+]

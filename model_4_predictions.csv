@@ -1,0 +1,755 @@
+title,price,year,mileage,source,location,full_description,model_group,predicted_price
+2022 Toyota Fortuner,563900,2022,71997,autotrader.co.za,Unknown,2022 Toyota Fortuner 2.4GD-6 4x4,Fortuner,587247.5
+2025 Toyota Starlet,249000,2025,14045,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Manual,Starlet,288911.72
+2025 Toyota Rumion,359900,2025,17639,autotrader.co.za,Unknown,2025 Toyota Rumion 1.5 SX Manual,Rumion,366918.78
+2022 Toyota Corolla Cross,329900,2022,50001,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 Xi,Corolla Cross,325913.5
+2025 Toyota Starlet,314900,2025,12000,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XR Auto,Starlet,281885.06
+2024 Toyota Land Cruiser 79,869990,2024,49108,autotrader.co.za,Unknown,2024 Toyota Land Cruiser 79 2.8GD-6 Single Cab,Land Cruiser,1469485.1
+2024 Toyota Corolla Quest,259000,2024,36945,autotrader.co.za,Unknown,2024 Toyota Corolla Quest 1.8 Plus Auto,Corolla,285825.6
+2017 Toyota Land Cruiser 200,959900,2017,95000,autotrader.co.za,Unknown,2017 Toyota Land Cruiser 200 4.5D-4D V8 GX,Land Cruiser,978122.56
+2025 Toyota Land Cruiser Prado,1399900,2025,18000,autotrader.co.za,Unknown,2025 Toyota Land Cruiser Prado 2.8GD TX,Land Cruiser,1461736.2
+2024 Toyota Vitz,184500,2024,45000,autotrader.co.za,Unknown,2024 Toyota Vitz 1.0 XR Manual,Vitz,188947.3
+2021 Toyota Land Cruiser 76,989950,2021,49800,autotrader.co.za,Unknown,2021 Toyota Land Cruiser 76 4.5D-4D LX V8 Station Wagon,Land Cruiser,1373060.9
+2025 Toyota Hilux,929900,2025,1209,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab 4x4 Legend 55,Hilux,693820.06
+2020 Toyota Corolla Quest,180000,2020,135000,autotrader.co.za,Unknown,2020 Toyota Corolla Quest 1.6,Corolla,230987.8
+2025 Toyota Quantum,759500,2025,1368,autotrader.co.za,Unknown,2025 Toyota Quantum 2.8 SlWB Bus 14-seater GL Manual,Quantum,834220.5
+2024 Toyota Corolla Quest,279900,2024,34401,autotrader.co.za,Unknown,2024 Toyota Corolla Quest 1.8 Plus,Corolla,283819.25
+2025 Toyota Hilux,489000,2025,20211,autotrader.co.za,Unknown,2025 Toyota Hilux 2.4GD-6 Single Cab Raider Manual,Hilux,555676.8
+2025 Toyota Hilux,569995,2025,22177,autotrader.co.za,Unknown,2025 Toyota Hilux 2.4GD-6 Double Cab Raider Auto,Hilux,560492.1
+2018 Toyota Hilux,369899,2018,196574,autotrader.co.za,Unknown,2018 Toyota Hilux 2.4GD-6 Double Cab SRX,Hilux,408716.28
+2025 Toyota Land Cruiser Prado,1569950,2025,100,autotrader.co.za,Unknown,2025 Toyota Land Cruiser Prado 2.8GD VX-R,Land Cruiser,1569644.0
+2025 Toyota Hilux,319895,2025,17310,autotrader.co.za,Unknown,2025 Toyota Hilux 2.0 Single Cab S (Aircon),Hilux,669030.75
+2024 Toyota Land Cruiser 76,1139000,2024,37000,autotrader.co.za,Unknown,2024 Toyota Land Cruiser 76 4.5D-4D LX V8 Station Wagon,Land Cruiser,1457293.4
+2022 Toyota Corolla Quest,165000,2022,62000,autotrader.co.za,Unknown,2022 Toyota Corolla Quest 1.8 Plus,Corolla,262963.1
+2025 Toyota Land Cruiser 79,1179900,2025,16093,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 79 2.8GD-6 Double Cab,Land Cruiser,1442275.8
+2024 Toyota Hilux,459900,2024,46660,autotrader.co.za,Unknown,2024 Toyota Hilux 2.4GD-6 Single Cab 4x4 SR,Hilux,541393.0
+2022 Toyota Land Cruiser 300,1659900,2022,85000,autotrader.co.za,Unknown,2022 Toyota Land Cruiser 300 3.3D ZX,Land Cruiser,1227335.9
+2021 Toyota C-HR,349895,2021,42029,autotrader.co.za,Unknown,2021 Toyota C-HR 1.2T Plus Auto,C-Hr,326033.7
+2022 Toyota Starlet,269950,2022,89000,autotrader.co.za,Unknown,2022 Toyota Starlet 1.5 XR Auto,Starlet,212656.7
+2025 Toyota Urban Cruiser,319900,2025,18000,autotrader.co.za,Unknown,2025 Toyota Urban Cruiser 1.5 XS,Urban Cruiser,339726.1
+2018 Toyota Corolla Quest,199900,2018,51000,autotrader.co.za,Unknown,2018 Toyota Corolla Quest 1.6 auto,Corolla,197590.95
+2024 Toyota RAV4,539900,2024,53020,autotrader.co.za,Unknown,2024 Toyota RAV4 2.0 GX-R AWD,Rav4,538787.75
+2024 Toyota Urban Cruiser,349800,2024,43000,autotrader.co.za,Unknown,2024 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,305908.94
+2022 Toyota Corolla Cross,309900,2022,72000,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 XS,Corolla Cross,344450.3
+2015 Toyota Hilux,299900,2015,303162,autotrader.co.za,Unknown,2015 Toyota Hilux 2.5D-4D Double Cab 4x4 SRX,Hilux,301440.28
+2021 Toyota Hilux,399900,2021,111800,autotrader.co.za,Unknown,2021 Toyota Hilux 2.4GD-6 Xtra Cab Raider,Hilux,521089.38
+2024 Toyota Vitz,189899,2024,35000,autotrader.co.za,Unknown,2024 Toyota Vitz 1.0 XR Auto,Vitz,195581.12
+2025 Toyota Starlet,269900,2025,23000,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,286317.28
+2020 Toyota Fortuner,449900,2020,98800,autotrader.co.za,Unknown,2020 Toyota Fortuner 2.4GD-6 Auto,Fortuner,501930.5
+2023 Toyota Fortuner,749900,2023,23000,autotrader.co.za,Unknown,2023 Toyota Fortuner 2.8GD-6 4x4 VX,Fortuner,703292.2
+2024 Toyota Corolla Cross,429900,2024,45000,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Hybrid XR,Corolla Cross,375031.44
+2018 Toyota Land Cruiser 200,1249950,2018,154120,autotrader.co.za,Unknown,2018 Toyota Land Cruiser 200 4.5D-4D V8 VX-R,Land Cruiser,985455.8
+2022 Toyota Quantum,669900,2022,42369,autotrader.co.za,Unknown,2022 Toyota Quantum 2.8 LWB Bus 11-Seater GL,Quantum,712800.9
+2025 Toyota Starlet Cross,299900,2025,29257,autotrader.co.za,Unknown,2025 Toyota Starlet Cross 1.5 XS Manual,Starlet,287261.56
+2023 Toyota Land Cruiser 79,1999000,2023,14500,autotrader.co.za,Unknown,2023 Toyota Land Cruiser 79 4.5D-4D LX V8 Double Cab,Land Cruiser,1529802.9
+2019 Toyota Corolla Quest,145000,2019,219589,autotrader.co.za,Unknown,2019 Toyota Corolla Quest 1.6 auto,Corolla,185813.64
+2015 Toyota Corolla Quest,149900,2015,111600,autotrader.co.za,Unknown,2015 Toyota Corolla Quest 1.6 Plus,Corolla,172104.94
+2020 Toyota Land Cruiser 79,1149900,2020,80679,autotrader.co.za,Unknown,2020 Toyota Land Cruiser 79 Land Cruiser 79 4.5D-4D LX V8,Land Cruiser,1122675.4
+2021 Toyota Hilux,589990,2021,135393,autotrader.co.za,Unknown,2021 Toyota Hilux 2.8GD-6 Double Cab Legend Auto,Hilux,483836.53
+2023 Toyota Corolla Cross,344900,2023,27000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 XS,Corolla Cross,358486.66
+2019 Toyota Land Cruiser 79,1199900,2019,69000,autotrader.co.za,Unknown,2019 Toyota Land Cruiser 79 4.5D-4D LX V8 Double Cab Namib,Land Cruiser,1147352.1
+2024 Toyota Corolla Cross,363900,2024,18591,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 XS,Corolla Cross,410823.2
+2025 Toyota Hilux,789900,2025,2112,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab Legend Auto,Hilux,638125.44
+2019 Toyota Land Cruiser 79,689990,2019,148000,autotrader.co.za,Unknown,2019 Toyota Land Cruiser 79 Land Cruiser 79 4.5D-4D LX V8,Land Cruiser,989827.1
+2022 Toyota Fortuner,599900,2022,74000,autotrader.co.za,Unknown,2022 Toyota Fortuner 2.8GD-6 VX,Fortuner,579761.3
+2024 Toyota Urban Cruiser,309950,2024,34817,autotrader.co.za,Unknown,2024 Toyota Urban Cruiser 1.5 XR Manual,Urban Cruiser,319483.44
+2024 Toyota Urban Cruiser,319995,2024,17516,autotrader.co.za,Unknown,2024 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,319620.38
+2022 Toyota Fortuner,609900,2022,49750,autotrader.co.za,Unknown,2022 Toyota Fortuner 2.8GD-6 VX,Fortuner,649276.44
+2025 Toyota Starlet,239895,2025,13937,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 Xi,Starlet,288911.72
+2025 Toyota Fortuner,689900,2025,5614,autotrader.co.za,Unknown,2025 Toyota Fortuner 2.4GD-6 Auto,Fortuner,819548.44
+2025 Toyota Starlet,268900,2025,19180,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,278350.62
+2025 Toyota Land Cruiser 79,2099900,2025,8000,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 79 4.5D-4D LX V8 Double Cab,Land Cruiser,1527904.4
+2023 Toyota Corolla Quest,254990,2023,44990,autotrader.co.za,Unknown,2023 Toyota Corolla Quest 1.8 Plus Auto,Corolla,261767.73
+2024 Toyota Fortuner,579950,2024,64000,autotrader.co.za,Unknown,2024 Toyota Fortuner 2.4GD-6 4x4,Fortuner,585401.2
+2022 Toyota Land Cruiser 300,1719900,2022,54000,autotrader.co.za,Unknown,2022 Toyota Land Cruiser 300 3.3D ZX,Land Cruiser,1187332.2
+2025 Toyota Starlet,299900,2025,6800,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XR Auto,Starlet,300700.25
+2018 Toyota RAV4,249990,2018,113000,autotrader.co.za,Unknown,2018 Toyota RAV4 2.0 GX,Rav4,312353.62
+2021 Toyota Starlet,199900,2021,104898,autotrader.co.za,Unknown,2021 Toyota Starlet 1.4 XR Auto,Starlet,191206.2
+2024 Toyota Corolla Cross,419995,2024,26918,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Hybrid XR,Corolla Cross,380802.88
+2023 Toyota Vitz,172950,2023,53500,autotrader.co.za,Unknown,2023 Toyota Vitz 1.0 XR Manual,Vitz,203626.66
+2025 Toyota HiAce,649800,2025,8558,autotrader.co.za,Unknown,2025 Toyota HiAce 2.5D-4D bus 14-seater GL,Other,680749.56
+2020 Toyota Starlet,149950,2020,65000,autotrader.co.za,Unknown,2020 Toyota Starlet 1.4 XS,Starlet,223478.14
+2024 Toyota Vitz,199990,2024,41645,autotrader.co.za,Unknown,2024 Toyota Vitz 1.0 XR Manual,Vitz,197622.94
+2024 Toyota Hilux,209900,2024,62000,autotrader.co.za,Unknown,2024 Toyota Hilux 2.4GD Single Cab S (Aircon),Hilux,529397.6
+2022 Toyota Land Cruiser 79,870000,2022,73000,autotrader.co.za,Unknown,2022 Toyota Land Cruiser 79 4.0 V6 Double Cab,Land Cruiser,1354009.4
+2025 Toyota Starlet,269850,2025,4137,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,284024.84
+2023 Toyota HiAce,469900,2023,163800,autotrader.co.za,Unknown,2023 Toyota HiAce 2.5D-4D Ses-Fikile 16-seater,Other,436199.56
+2025 Toyota Fortuner,859800,2025,21000,autotrader.co.za,Unknown,2025 Toyota Fortuner 2.8GD-6 4x4 GR-Sport,Fortuner,744461.4
+2023 Toyota Rumion,329950,2023,148500,autotrader.co.za,Unknown,2023 Toyota Rumion 1.5 TX Auto,Rumion,282598.3
+2019 Toyota Hilux,389995,2019,105000,autotrader.co.za,Unknown,2019 Toyota Hilux 2.8GD-6 Double Cab Raider auto,Hilux,452083.0
+2024 Toyota Starlet,239990,2024,20311,autotrader.co.za,Unknown,2024 Toyota Starlet 1.5 Xi,Starlet,268741.6
+2023 Toyota Corolla Quest,259900,2023,42533,autotrader.co.za,Unknown,2023 Toyota Corolla Quest 1.8 Plus Auto,Corolla,271252.16
+2025 Toyota Starlet,269900,2025,2594,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,285672.12
+2025 Toyota Starlet,269800,2025,10531,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,277115.78
+2015 Toyota Fortuner,249950,2015,253160,autotrader.co.za,Unknown,2015 Toyota Fortuner 2.5D-4D,Fortuner,341787.4
+2017 Toyota Hilux,549900,2017,74040,autotrader.co.za,Unknown,2017 Toyota Hilux 4.0 V6 Double Cab 4x4 Raider,Hilux,452521.84
+2020 Toyota Quantum,599995,2020,92000,autotrader.co.za,Unknown,2020 Toyota Quantum 2.8 SLWB Bus 14-Seater GL,Quantum,645111.25
+2025 Toyota Corolla Cross,429990,2025,6200,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 Hybrid XR,Corolla Cross,476660.4
+2022 Toyota Starlet,234995,2022,59060,autotrader.co.za,Unknown,2022 Toyota Starlet 1.4 XR Auto,Starlet,219171.47
+2023 Toyota Corolla Cross,349900,2023,61105,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 XS,Corolla Cross,349454.5
+2020 Toyota Land Cruiser 76,949950,2020,46856,autotrader.co.za,Unknown,2020 Toyota Land Cruiser 76 4.5D-4D LX V8 Station Wagon,Land Cruiser,1260204.8
+2023 Toyota Fortuner,469999,2023,44000,autotrader.co.za,Unknown,2023 Toyota Fortuner 2.4GD-6 Auto,Fortuner,620814.4
+2017 Toyota Etios,169990,2017,97819,autotrader.co.za,Unknown,2017 Toyota Etios Cross 1.5 Xs,Etios,139569.66
+2025 Toyota Starlet Cross,340285,2025,16148,autotrader.co.za,Unknown,2025 Toyota Starlet Cross 1.5 XS Manual,Starlet,283794.47
+2021 Toyota Corolla,309990,2021,90921,autotrader.co.za,Unknown,2021 Toyota Corolla 2.0 XR,Corolla,254609.72
+2025 Toyota Land Cruiser Prado,1320000,2025,3922,autotrader.co.za,Unknown,2025 Toyota Land Cruiser Prado 2.8GD TX,Land Cruiser,1416041.6
+2025 Toyota Land Cruiser 79,1450990,2025,1,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 79 2.8GD-6 Single Cab,Land Cruiser,1197746.0
+2025 Toyota Starlet,279900,2025,18000,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,282952.3
+2022 Toyota Agya,179900,2022,57210,autotrader.co.za,Unknown,2022 Toyota Agya 1.0 (Audio),Agya,152830.12
+2020 Toyota Hilux,559800,2020,145172,autotrader.co.za,Unknown,2020 Toyota Hilux 2.8GD-6 Double Cab Legend 50 Auto,Hilux,443294.66
+2024 Toyota Starlet,259900,2024,71846,autotrader.co.za,Unknown,2024 Toyota Starlet 1.5 XS Auto,Starlet,253171.38
+2017 Toyota Fortuner,369800,2017,208500,autotrader.co.za,Unknown,2017 Toyota Fortuner 2.8GD-6 Auto,Fortuner,384865.1
+2022 Toyota Hilux,619990,2022,98486,autotrader.co.za,Unknown,2022 Toyota Hilux 2.8GD-6 Double Cab Legend Auto,Hilux,506579.3
+2020 Toyota Hilux,379990,2020,166000,autotrader.co.za,Unknown,2020 Toyota Hilux 2.4GD-6 Raider,Hilux,401107.75
+2025 Toyota Urban Cruiser,338900,2025,20,autotrader.co.za,Unknown,2025 Toyota Urban Cruiser 1.5 XS,Urban Cruiser,348505.03
+2024 Toyota Corolla Quest,279995,2024,54000,autotrader.co.za,Unknown,2024 Toyota Corolla Quest 1.8 Plus Auto,Corolla,286712.6
+2024 Toyota Urban Cruiser,349900,2024,38708,autotrader.co.za,Unknown,2024 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,321164.9
+2025 Toyota Starlet,237400,2025,22087,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 Xi,Starlet,289084.12
+Toyota Hilux,417900,2025,20250,cars.co.za,Gauteng,Toyota Hilux,Hilux,555676.8
+2017 Toyota Fortuner,389900,2017,159500,autotrader.co.za,Unknown,2017 Toyota Fortuner 2.4GD-6 Auto,Fortuner,417745.06
+2025 Toyota Land Cruiser 76,999995,2025,8500,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 76 2.8GD-6 Station Wagon LX Manual,Land Cruiser,1551137.4
+2023 Toyota Corolla Quest,259900,2023,69930,autotrader.co.za,Unknown,2023 Toyota Corolla Quest 1.8 Plus,Corolla,274830.97
+2025 Toyota Urban Cruiser,359900,2025,24752,autotrader.co.za,Unknown,2025 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,336375.8
+2017 Toyota Land Cruiser 200,899000,2017,150000,autotrader.co.za,Unknown,2017 Toyota Land Cruiser 200 4.5D-4D V8 GX,Land Cruiser,934657.1
+2023 Toyota Hilux,569990,2023,67393,autotrader.co.za,Unknown,2023 Toyota Hilux 2.4GD-6 Double Cab 4x4 Raider,Hilux,538872.5
+2025 Toyota Land Cruiser Prado,1449800,2025,30000,autotrader.co.za,Unknown,2025 Toyota Land Cruiser Prado 2.8GD VX-R,Land Cruiser,1506878.0
+2024 Toyota Vitz,189900,2024,25183,autotrader.co.za,Unknown,2024 Toyota Vitz 1.0 XR Manual,Vitz,192772.44
+2021 Toyota Fortuner,459900,2021,154917,autotrader.co.za,Unknown,2021 Toyota Fortuner 2.4GD-6 Auto,Fortuner,500779.2
+2025 Toyota Land Cruiser 79,1189000,2025,4850,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 79 2.8GD-6 Double Cab,Land Cruiser,1230196.8
+2024 Toyota Corolla Quest,259900,2024,40913,autotrader.co.za,Unknown,2024 Toyota Corolla Quest 1.8 Plus Auto,Corolla,287052.78
+2021 Toyota Fortuner,619900,2021,46036,autotrader.co.za,Unknown,2021 Toyota Fortuner 2.8GD-6 VX,Fortuner,617287.5
+2025 Toyota Land Cruiser 79,1399900,2025,13530,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 79 2.8GD-6 Double Cab,Land Cruiser,1472996.2
+2024 Toyota Hilux,599700,2024,61000,autotrader.co.za,Unknown,2024 Toyota Hilux 2.4GD-6 Double Cab 4x4 Raider X Auto,Hilux,523814.38
+2023 Toyota Fortuner,639000,2023,61000,autotrader.co.za,Unknown,2023 Toyota Fortuner 2.8GD-6,Fortuner,605521.3
+2025 Toyota Hilux,1029900,2025,14902,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab 4x4 GR-Sport,Hilux,663922.44
+2022 Toyota Agya,162950,2022,96070,autotrader.co.za,Unknown,2022 Toyota Agya 1.0 Auto (Audio),Agya,174471.66
+2025 Toyota Starlet,289899,2025,500,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XR Manual,Starlet,291036.6
+2022 Toyota Fortuner,599900,2022,68000,autotrader.co.za,Unknown,2022 Toyota Fortuner 2.8GD-6 VX,Fortuner,585639.0
+2018 Toyota Hilux,299900,2018,335000,autotrader.co.za,Unknown,2018 Toyota Hilux 2.4GD-6 4x4 SR,Hilux,359214.16
+2024 Toyota Urban Cruiser,339990,2024,24500,autotrader.co.za,Unknown,2024 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,327047.38
+2018 Toyota Corolla Quest,149900,2018,134000,autotrader.co.za,Unknown,2018 Toyota Corolla Quest 1.6,Corolla,190844.92
+2024 Toyota Hilux,764500,2024,44100,autotrader.co.za,Unknown,2024 Toyota Hilux 2.8GD-6 Double Cab 4x4 Legend Auto,Hilux,476091.1
+2024 Toyota Vitz,190400,2024,24088,autotrader.co.za,Unknown,2024 Toyota Vitz 1.0 XR Auto,Vitz,194059.11
+2021 Toyota Hilux,419999,2021,122062,autotrader.co.za,Unknown,2021 Toyota Hilux 2.4GD-6 Xtra Cab Raider,Hilux,458721.7
+2023 Toyota Corolla Quest,259999,2023,67000,autotrader.co.za,Unknown,2023 Toyota Corolla Quest 1.8 Plus,Corolla,259626.47
+2024 Toyota Fortuner,789990,2024,49500,autotrader.co.za,Unknown,2024 Toyota Fortuner 2.8GD-6 4x4 VX,Fortuner,695768.4
+2022 Toyota Hilux,429900,2022,114300,autotrader.co.za,Unknown,2022 Toyota Hilux 2.4GD-6 4x4 Raider,Hilux,528258.1
+2025 Toyota Starlet Cross,369995,2025,7500,autotrader.co.za,Unknown,2025 Toyota Starlet Cross 1.5 XR Auto,Starlet,296300.38
+2023 Toyota Fortuner,669900,2023,63568,autotrader.co.za,Unknown,2023 Toyota Fortuner 2.8GD-6 VX,Fortuner,605453.44
+2025 Toyota Hilux,849900,2025,7533,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab Legend 55,Hilux,753800.3
+2020 Toyota Yaris,189000,2020,127000,autotrader.co.za,Unknown,2020 Toyota Yaris 1.5 Xi,Yaris,220518.34
+2016 Toyota Hilux,369999,2016,183000,autotrader.co.za,Unknown,2016 Toyota Hilux 2.8GD-6 Double Cab Raider,Hilux,372936.5
+2016 Toyota Fortuner,409900,2016,169000,autotrader.co.za,Unknown,2016 Toyota Fortuner 2.8GD-6 4x4 Auto,Fortuner,405027.3
+2025 Toyota Land Cruiser 79,1189900,2025,500,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 79 2.8GD-6 Double Cab,Land Cruiser,1271949.1
+2021 Toyota Quantum,529900,2021,129149,autotrader.co.za,Unknown,2021 Toyota Quantum 2.5D-4D GL 14-Seater Bus,Quantum,529946.0
+2022 Toyota Land Cruiser 79,899900,2022,138000,autotrader.co.za,Unknown,2022 Toyota Land Cruiser 79 4.5D-4D LX V8 Double Cab,Land Cruiser,893304.0
+2023 Toyota Hilux,619900,2023,30400,autotrader.co.za,Unknown,2023 Toyota Hilux 2.8GD-6 Double Cab Raider auto,Hilux,635864.25
+2025 Toyota Starlet Cross,329950,2025,21867,autotrader.co.za,Unknown,2025 Toyota Starlet Cross 1.5 XS Auto,Starlet,286524.3
+2024 Toyota Corolla Cross,379000,2024,23068,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Hybrid XS,Corolla Cross,383481.06
+2023 Toyota Corolla Cross,420000,2023,36000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 XR,Corolla Cross,363046.8
+2023 Toyota Corolla Cross,319890,2023,70000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 XS,Corolla Cross,356987.88
+2025 Toyota Vitz,209895,2025,3822,autotrader.co.za,Unknown,2025 Toyota Vitz 1.0 XR Auto,Vitz,225270.73
+2025 Toyota Corolla Cross,469900,2025,5654,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 HEV XR,Corolla Cross,401978.25
+2021 Toyota Corolla Cross,349900,2021,70000,autotrader.co.za,Unknown,2021 Toyota Corolla Cross 1.8 XR,Corolla Cross,309556.94
+2021 Toyota Urban Cruiser,259900,2021,95000,autotrader.co.za,Unknown,2021 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,227836.06
+2025 Toyota Hilux,459900,2025,30441,autotrader.co.za,Unknown,2025 Toyota Hilux 2.4GD-6 Single Cab SR,Hilux,616268.94
+2021 Toyota Starlet,224990,2021,35000,autotrader.co.za,Unknown,2021 Toyota Starlet 1.4 XS Auto,Starlet,236860.22
+2017 Toyota Hilux,399880,2017,169469,autotrader.co.za,Unknown,2017 Toyota Hilux 2.8GD-6 Xtra cab 4x4 Raider,Hilux,293920.6
+2021 Toyota FJ Cruiser,619900,2021,103186,autotrader.co.za,Unknown,2021 Toyota FJ Cruiser FJ Cruiser,Other,607200.56
+2025 Toyota Urban Cruiser,349895,2025,4306,autotrader.co.za,Unknown,2025 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,339058.5
+2025 Toyota Hilux,789990,2025,8574,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab Legend 55,Hilux,722698.7
+2025 Toyota Urban Cruiser,309900,2025,18600,autotrader.co.za,Unknown,2025 Toyota Urban Cruiser 1.5 XS,Urban Cruiser,342450.94
+2021 Toyota Avanza,289500,2021,110500,autotrader.co.za,Unknown,2021 Toyota Avanza 1.5 SX,Avanza,238797.47
+2021 Toyota Fortuner,529950,2021,64000,autotrader.co.za,Unknown,2021 Toyota Fortuner 2.8GD-6,Fortuner,570243.56
+2024 Toyota Corolla Cross,439900,2024,40000,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Hybrid Gr-sport,Corolla Cross,381518.7
+2019 Toyota RAV4,329900,2019,118621,autotrader.co.za,Unknown,2019 Toyota RAV4 2.0 GX Auto,Rav4,329906.78
+2022 Toyota Corolla Quest,219990,2022,94000,autotrader.co.za,Unknown,2022 Toyota Corolla Quest 1.8 Plus,Corolla,249698.67
+2025 Toyota Corolla Cross,479000,2025,588,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 GR-Sport,Corolla Cross,786733.4
+2019 Toyota Fortuner,439950,2019,130000,autotrader.co.za,Unknown,2019 Toyota Fortuner 2.4GD-6 4x4 Auto,Fortuner,455028.34
+2024 Toyota Corolla Quest,269900,2024,23700,autotrader.co.za,Unknown,2024 Toyota Corolla Quest 1.8 Plus,Corolla,325456.47
+2019 Toyota Fortuner,479900,2019,139328,autotrader.co.za,Unknown,2019 Toyota Fortuner 2.8GD-6 4x4 Auto,Fortuner,441846.56
+2024 Toyota Corolla Quest,339900,2024,39000,autotrader.co.za,Unknown,2024 Toyota Corolla Quest 1.8 Exclusive auto,Corolla,285825.6
+2025 Toyota Hilux,679900,2025,13893,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab Raider auto,Hilux,648732.0
+2023 Toyota Corolla Cross,379950,2023,45000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 GR-Sport,Corolla Cross,353562.4
+2016 Toyota Hilux,469900,2016,144138,autotrader.co.za,Unknown,2016 Toyota Hilux 2.8GD-6 Double Cab 4x4 Raider Auto,Hilux,361823.7
+2018 Toyota Corolla,239880,2018,80984,autotrader.co.za,Unknown,2018 Toyota Corolla 1.6 Prestige Auto,Corolla,189575.3
+2025 Toyota Land Cruiser Prado,1389900,2025,2000,autotrader.co.za,Unknown,2025 Toyota Land Cruiser Prado 2.8GD TX,Land Cruiser,1300502.5
+2021 Toyota Land Cruiser 200,1699900,2021,49000,autotrader.co.za,Unknown,2021 Toyota Land Cruiser 200 4.5D-4D V8 VX-R,Land Cruiser,1373060.9
+2025 Toyota Corolla Cross,484895,2025,14,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 HEV XR,Corolla Cross,433926.6
+2025 Toyota Land Cruiser 300,2149900,2025,9800,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 300 3.3D GR-Sport,Land Cruiser,1556522.1
+2024 Toyota Hilux,329900,2024,38834,autotrader.co.za,Unknown,2024 Toyota Hilux 2.4GD Single Cab S (Aircon),Hilux,545065.44
+2024 Toyota Fortuner,549990,2024,96000,autotrader.co.za,Unknown,2024 Toyota Fortuner 2.4GD-6 Auto,Fortuner,547435.5
+2025 Toyota Starlet,249995,2025,700,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,321092.6
+2024 Toyota Land Cruiser Prado,1169900,2024,47000,autotrader.co.za,Unknown,2024 Toyota Land Cruiser Prado 2.8GD VX-L,Land Cruiser,1382778.8
+2023 Toyota Starlet,249500,2023,56000,autotrader.co.za,Unknown,2023 Toyota Starlet 1.5 XS Auto,Starlet,238688.06
+2022 Toyota Land Cruiser 79,1499900,2022,29000,autotrader.co.za,Unknown,2022 Toyota Land Cruiser 79 Land Cruiser 79 4.5D-4D LX V8 Double Cab 70th Anniversary,Land Cruiser,1292585.5
+2022 Toyota Land Cruiser Prado,1099900,2022,41000,autotrader.co.za,Unknown,2022 Toyota Land Cruiser Prado 2.8GD VX-L,Land Cruiser,1197794.6
+2023 Toyota Corolla Cross,369900,2023,100000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 Hybrid XS,Corolla Cross,317848.75
+2021 Toyota Hilux,469000,2021,115000,autotrader.co.za,Unknown,2021 Toyota Hilux 2.4GD-6 Double Cab Raider Auto,Hilux,472234.5
+2020 Toyota Corolla Quest,229900,2020,33000,autotrader.co.za,Unknown,2020 Toyota Corolla Quest 1.8,Corolla,210567.84
+2021 Toyota Land Cruiser Prado,899995,2021,126604,autotrader.co.za,Unknown,2021 Toyota Land Cruiser Prado 2.8GD VX-L,Land Cruiser,937512.6
+2025 Toyota Fortuner,859990,2025,10000,autotrader.co.za,Unknown,2025 Toyota Fortuner 2.8GD-6 4x4 GR-Sport,Fortuner,778382.94
+2021 Toyota GR Supra,949999,2021,39202,autotrader.co.za,Unknown,2021 Toyota GR Supra 3.0T Track,Other,787586.2
+2022 Toyota Urban Cruiser,279000,2022,39312,autotrader.co.za,Unknown,2022 Toyota Urban Cruiser 1.5 XS Auto,Urban Cruiser,270590.12
+2022 Toyota Land Cruiser 79,1299950,2022,64718,autotrader.co.za,Unknown,2022 Toyota Land Cruiser 79 4.5D-4D LX V8 Double Cab,Land Cruiser,1121419.8
+2024 Toyota Corolla Cross,389995,2024,38433,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Hybrid XS,Corolla Cross,381518.7
+2025 Toyota Hilux,569000,2025,12208,autotrader.co.za,Unknown,2025 Toyota Hilux 2.4GD-6 Double Cab Raider Auto,Hilux,673006.6
+2025 Toyota Corolla Cross,459900,2025,3500,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 XR,Corolla Cross,456115.47
+2020 Toyota RAV4,409900,2020,115000,autotrader.co.za,Unknown,2020 Toyota RAV4 2.0 AWD GX-R,Rav4,351374.9
+2020 Toyota Fortuner,449990,2020,152000,autotrader.co.za,Unknown,2020 Toyota Fortuner 2.4GD-6 Auto,Fortuner,477302.16
+2023 Toyota Corolla Quest,239900,2023,61000,autotrader.co.za,Unknown,2023 Toyota Corolla Quest 1.8 Plus,Corolla,264419.66
+2024 Toyota Starlet Cross,292900,2024,28280,autotrader.co.za,Unknown,2024 Toyota Starlet Cross 1.5 XS Auto,Starlet,263431.66
+2022 Toyota Land Cruiser 76,1099950,2022,36100,autotrader.co.za,Unknown,2022 Toyota Land Cruiser 76 4.5D-4D LX V8 Station Wagon,Land Cruiser,1345047.4
+2021 Toyota Fortuner,589895,2021,92859,autotrader.co.za,Unknown,2021 Toyota Fortuner 2.8GD-6 4x4 VX,Fortuner,546029.0
+2025 Toyota Vitz,229900,2025,5000,autotrader.co.za,Unknown,2025 Toyota Vitz 1.0 XR Auto,Vitz,208879.06
+2016 Toyota Aygo,89900,2016,215000,autotrader.co.za,Unknown,2016 Toyota Aygo 1.0 X-Play,Other,344584.44
+2018 Toyota Fortuner,429999,2018,91000,autotrader.co.za,Unknown,2018 Toyota Fortuner 2.8GD-6 4x4 Auto,Fortuner,435360.94
+2025 Toyota Starlet,279900,2025,19940,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XR Auto,Starlet,278350.62
+2015 Toyota Fortuner,319950,2015,190000,autotrader.co.za,Unknown,2015 Toyota Fortuner 3.0D-4D Auto,Fortuner,340541.5
+2015 Toyota Yaris,139800,2015,160000,autotrader.co.za,Unknown,2015 Toyota Yaris 1.0,Yaris,168786.61
+2024 Toyota Urban Cruiser,299900,2024,49812,autotrader.co.za,Unknown,2024 Toyota Urban Cruiser 1.5 XS,Urban Cruiser,318052.84
+2025 Toyota Corolla Quest,309900,2025,23520,autotrader.co.za,Unknown,2025 Toyota Corolla Quest 1.8 Plus Auto,Corolla,397173.72
+2021 Toyota Urban Cruiser,229000,2021,76999,autotrader.co.za,Unknown,2021 Toyota Urban Cruiser 1.5 XS,Urban Cruiser,229052.27
+2023 Toyota Corolla Cross,389900,2023,46674,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 Hybrid XS,Corolla Cross,368553.16
+2022 Toyota Hilux,394900,2022,149094,autotrader.co.za,Unknown,2022 Toyota Hilux 2.4GD-6 Double Cab SR,Hilux,455585.12
+2024 Toyota Vitz,199990,2024,22924,autotrader.co.za,Unknown,2024 Toyota Vitz 1.0 XR Auto,Vitz,195552.89
+2021 Toyota Hilux,599900,2021,77788,autotrader.co.za,Unknown,2021 Toyota Hilux 2.8GD-6 Double Cab 4x4 Raider Auto,Hilux,534529.6
+2021 Toyota Starlet,229995,2021,116321,autotrader.co.za,Unknown,2021 Toyota Starlet 1.4 XR Auto,Starlet,205024.36
+2023 Toyota Land Cruiser 79,789995,2023,33889,autotrader.co.za,Unknown,2023 Toyota Land Cruiser 79 Land Cruiser 79 4.2D Double Cab,Land Cruiser,1474854.8
+2023 Toyota Starlet,229999,2023,37000,autotrader.co.za,Unknown,2023 Toyota Starlet 1.5 Xi,Starlet,254843.64
+2023 Toyota Hilux,539900,2023,88000,autotrader.co.za,Unknown,2023 Toyota Hilux 2.4GD-6 Double Cab 4x4 Raider,Hilux,510498.9
+2021 Toyota Fortuner,494900,2021,125000,autotrader.co.za,Unknown,2021 Toyota Fortuner 2.4GD-6 Auto,Fortuner,536473.2
+2021 Toyota Corolla Quest,228888,2021,94000,autotrader.co.za,Unknown,2021 Toyota Corolla Quest 1.8,Corolla,233570.25
+2025 Toyota Hilux,869900,2025,1600,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 48v Double Cab Legend Rs,Hilux,773174.25
+2024 Toyota Vitz,194950,2024,38000,autotrader.co.za,Unknown,2024 Toyota Vitz 1.0 XR Manual,Vitz,193846.78
+2023 Toyota Corolla Cross,429990,2023,73368,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 Hybrid XR,Corolla Cross,353418.5
+2025 Toyota RAV4,629900,2025,29000,autotrader.co.za,Unknown,2025 Toyota RAV4 2.5 VX AWD,Rav4,640449.8
+2020 Toyota Corolla Quest,219995,2020,80000,autotrader.co.za,Unknown,2020 Toyota Corolla Quest 1.8 Plus,Corolla,229477.53
+2021 Toyota Fortuner,569950,2021,63565,autotrader.co.za,Unknown,2021 Toyota Fortuner 2.8GD-6 VX,Fortuner,587087.44
+2022 Toyota Starlet,239995,2022,66300,autotrader.co.za,Unknown,2022 Toyota Starlet 1.4 XR,Starlet,220263.1
+2025 Toyota Starlet,279900,2025,2500,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,285672.12
+2025 Toyota Starlet,261995,2025,9500,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,294603.28
+2016 Toyota Hilux,399900,2016,245110,autotrader.co.za,Unknown,2016 Toyota Hilux 2.8GD-6 Double Cab 4x4 Raider,Hilux,377279.97
+2019 Toyota Etios,174900,2019,136000,autotrader.co.za,Unknown,2019 Toyota Etios Sedan 1.5 Sprint,Etios,164594.64
+2022 Toyota Corolla Cross,295000,2022,12000,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 Xi,Corolla Cross,376722.0
+2024 Toyota Urban Cruiser,294900,2024,46439,autotrader.co.za,Unknown,2024 Toyota Urban Cruiser 1.5 XS,Urban Cruiser,302030.25
+2023 Toyota Corolla Cross,388879,2023,62000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 GR-Sport,Corolla Cross,349386.62
+2019 Toyota RAV4,299999,2019,166264,autotrader.co.za,Unknown,2019 Toyota RAV4 2.0 GX Auto,Rav4,352169.2
+2018 Toyota C-HR,214900,2018,146000,autotrader.co.za,Unknown,2018 Toyota C-HR 1.2T,C-Hr,260961.53
+2017 Toyota RAV4,239990,2017,171793,autotrader.co.za,Unknown,2017 Toyota RAV4 2.0 GX Auto,Rav4,262269.28
+2025 Toyota Corolla Cross,489900,2025,26,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 HEV XR,Corolla Cross,433926.6
+2020 Toyota Land Cruiser Prado,899950,2020,78000,autotrader.co.za,Unknown,2020 Toyota Land Cruiser Prado 2.8GD VX-L,Land Cruiser,1103118.1
+2020 Toyota Yaris,229900,2020,41000,autotrader.co.za,Unknown,2020 Toyota Yaris 1.5 XS,Yaris,223354.3
+2018 Toyota Land Cruiser 79,719900,2018,118258,autotrader.co.za,Unknown,2018 Toyota Land Cruiser 79 Land Cruiser 79 4.5D-4D LX V8,Land Cruiser,1073302.1
+2021 Toyota Starlet,224895,2021,62314,autotrader.co.za,Unknown,2021 Toyota Starlet 1.4 XR,Starlet,235657.56
+2016 Toyota RAV4,299900,2016,148900,autotrader.co.za,Unknown,2016 Toyota RAV4 2.2D-4D AWD GX,Rav4,230062.61
+2022 Toyota Corolla Cross,279990,2022,117046,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 Xi,Corolla Cross,301443.2
+2023 Toyota Land Cruiser 300,1439900,2023,75600,autotrader.co.za,Unknown,2023 Toyota Land Cruiser 300 3.5T ZX,Land Cruiser,1154566.2
+2024 Toyota Corolla Cross,379900,2024,48333,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 XS,Corolla Cross,394069.3
+2018 Toyota Etios,139995,2018,132850,autotrader.co.za,Unknown,2018 Toyota Etios Cross 1.5 Xs,Etios,150325.02
+2024 Toyota Corolla Quest,269800,2024,48300,autotrader.co.za,Unknown,2024 Toyota Corolla Quest 1.8 Plus,Corolla,301208.38
+2024 Toyota Fortuner,679900,2024,57918,autotrader.co.za,Unknown,2024 Toyota Fortuner 2.8GD-6 4x4,Fortuner,596557.6
+2025 Toyota Starlet,349800,2025,5225,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XR Auto,Starlet,288816.9
+2019 Toyota Etios,159995,2019,61500,autotrader.co.za,Unknown,2019 Toyota Etios hatch 1.5 Sprint,Etios,172124.06
+2023 Toyota Hilux,749000,2023,45500,autotrader.co.za,Unknown,2023 Toyota Hilux 2.8GD-6 Double Cab 4x4 Legend Auto,Hilux,521464.0
+2023 Toyota RAV4,622700,2023,46000,autotrader.co.za,Unknown,2023 Toyota RAV4 2.5 Hybrid VX E-Four,Rav4,553456.3
+2025 Toyota HiAce,549900,2025,9900,autotrader.co.za,Unknown,2025 Toyota HiAce 2.5D-4D Ses-Fikile 16-seater,Other,686134.4
+2024 Toyota Fortuner,619000,2024,40000,autotrader.co.za,Unknown,2024 Toyota Fortuner 2.4GD-6 4x4,Fortuner,642477.25
+2025 Toyota Hilux,583900,2025,47,autotrader.co.za,Unknown,2025 Toyota Hilux 2.4GD-6 Double Cab Raider Manual,Hilux,598670.9
+2022 Toyota Land Cruiser 300,1569999,2022,120000,autotrader.co.za,Unknown,2022 Toyota Land Cruiser 300 3.3D ZX,Land Cruiser,1084721.1
+2019 Toyota Quantum,429900,2019,256700,autotrader.co.za,Unknown,2019 Toyota Quantum 2.8 LWB Bus 11-Seater GL,Quantum,431800.34
+2024 Toyota Corolla Quest,274900,2024,46478,autotrader.co.za,Unknown,2024 Toyota Corolla Quest 1.8 Plus Auto,Corolla,295677.38
+2025 Toyota Corolla Cross,479899,2025,5000,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 HEV XR,Corolla Cross,455507.75
+2023 Toyota Corolla Quest,219995,2023,96637,autotrader.co.za,Unknown,2023 Toyota Corolla Quest 1.8 Plus,Corolla,260152.23
+2025 Toyota Land Cruiser Prado,1299900,2025,17000,autotrader.co.za,Unknown,2025 Toyota Land Cruiser Prado 2.8GD TX,Land Cruiser,1406741.0
+2017 Toyota RAV4,249995,2017,93500,autotrader.co.za,Unknown,2017 Toyota RAV4 2.0 GX,Rav4,267281.28
+2023 Toyota Corolla Cross,349900,2023,47500,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 XS,Corolla Cross,368553.16
+2022 Toyota Urban Cruiser,259995,2022,27000,autotrader.co.za,Unknown,2022 Toyota Urban Cruiser 1.5 XS Auto,Urban Cruiser,269604.97
+2021 Toyota Agya,149000,2021,129624,autotrader.co.za,Unknown,2021 Toyota Agya 1.0 Auto (Audio),Agya,165154.48
+2022 Toyota Urban Cruiser,279900,2022,70000,autotrader.co.za,Unknown,2022 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,264157.44
+2025 Toyota Hilux,589900,2025,9000,autotrader.co.za,Unknown,2025 Toyota Hilux 2.4GD-6 Double Cab Raider Auto,Hilux,722698.7
+2024 Toyota Corolla Cross,359901,2024,25394,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 XS,Corolla Cross,393779.78
+2019 Toyota Yaris,229900,2019,28700,autotrader.co.za,Unknown,2019 Toyota Yaris 1.5 XS Auto,Yaris,236345.72
+2020 Toyota Fortuner,509995,2020,62000,autotrader.co.za,Unknown,2020 Toyota Fortuner 2.8GD-6 Auto,Fortuner,548774.2
+2025 Toyota Urban Cruiser,352500,2025,10539,autotrader.co.za,Unknown,2025 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,334027.16
+2022 Toyota Hilux,649900,2022,62000,autotrader.co.za,Unknown,2022 Toyota Hilux 2.8GD-6 Double Cab Legend Auto,Hilux,556195.2
+2016 Toyota Etios,129990,2016,120000,autotrader.co.za,Unknown,2016 Toyota Etios Hatch 1.5 Xs,Etios,149679.64
+2020 Toyota Land Cruiser Prado,799899,2020,110685,autotrader.co.za,Unknown,2020 Toyota Land Cruiser Prado 4.0 VX-L,Land Cruiser,981570.7
+2025 Toyota Starlet Cross,304995,2025,19192,autotrader.co.za,Unknown,2025 Toyota Starlet Cross 1.5 XS Auto,Starlet,278350.62
+2024 Toyota Starlet,259900,2024,19116,autotrader.co.za,Unknown,2024 Toyota Starlet 1.5 XR Manual,Starlet,267830.03
+2018 Toyota Aygo,139990,2018,83000,autotrader.co.za,Unknown,2018 Toyota Aygo 1.0,Other,139527.53
+2025 Toyota Corolla Cross,399900,2025,23362,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 XR,Corolla Cross,405006.78
+2025 Toyota Vitz,199900,2025,6518,autotrader.co.za,Unknown,2025 Toyota Vitz 1.0 XR Auto,Vitz,200475.7
+2023 Toyota Starlet,259900,2023,48851,autotrader.co.za,Unknown,2023 Toyota Starlet 1.5 XS Auto,Starlet,265444.72
+2019 Toyota Corolla,209990,2019,151000,autotrader.co.za,Unknown,2019 Toyota Corolla 1.6 Prestige Auto,Corolla,193213.36
+2023 Toyota Land Cruiser Prado,1149900,2023,33000,autotrader.co.za,Unknown,2023 Toyota Land Cruiser Prado 2.8GD VX-L,Land Cruiser,1474854.8
+2025 Toyota Starlet,309800,2025,4115,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XR Auto,Starlet,284024.84
+2025 Toyota Corolla Cross,434895,2025,12,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 HEV XS,Corolla Cross,433926.6
+2025 Toyota Vitz,199900,2025,1500,autotrader.co.za,Unknown,2025 Toyota Vitz 1.0 XR Auto,Vitz,211797.86
+2019 Toyota Corolla Quest,169900,2019,175000,autotrader.co.za,Unknown,2019 Toyota Corolla Quest 1.6,Corolla,203383.72
+2025 Toyota Quantum,629000,2025,9877,autotrader.co.za,Unknown,2025 Toyota Quantum 2.8 LWB Crew Cab,Quantum,665587.06
+2025 Toyota Vitz,209000,2025,9848,autotrader.co.za,Unknown,2025 Toyota Vitz 1.0 XR Manual,Vitz,214068.84
+2023 Toyota Land Cruiser Prado,1149900,2023,34540,autotrader.co.za,Unknown,2023 Toyota Land Cruiser Prado 2.8GD VX-L,Land Cruiser,1427207.6
+2025 Toyota Quantum,689900,2025,8000,autotrader.co.za,Unknown,2025 Toyota Quantum 2.8 LWB Panel Van,Quantum,667424.75
+2023 Toyota Corolla Cross,399900,2023,21000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 XR,Corolla Cross,386650.5
+2024 Toyota Urban Cruiser,309900,2024,26100,autotrader.co.za,Unknown,2024 Toyota Urban Cruiser 1.5 XS,Urban Cruiser,323337.06
+2021 Toyota Starlet,219800,2021,76500,autotrader.co.za,Unknown,2021 Toyota Starlet 1.4 XS Auto,Starlet,206326.58
+2016 Toyota Land Cruiser 200,899990,2016,259000,autotrader.co.za,Unknown,2016 Toyota Land Cruiser 200 4.5D-4D V8 VX,Land Cruiser,637115.06
+2019 Toyota Yaris,226890,2019,78200,autotrader.co.za,Unknown,2019 Toyota Yaris 1.5 XS Auto,Yaris,204211.22
+2024 Toyota RAV4,569900,2024,27083,autotrader.co.za,Unknown,2024 Toyota RAV4 2.5 Hybrid GX-R E-Four,Rav4,630045.8
+2025 Toyota Land Cruiser 79,1029995,2025,300,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 79 2.8GD-6 Single Cab Manual,Land Cruiser,1496033.5
+2020 Toyota Fortuner,419990,2020,123000,autotrader.co.za,Unknown,2020 Toyota Fortuner 2.4GD-6 Auto,Fortuner,500677.75
+2025 Toyota Vitz,205000,2025,14489,autotrader.co.za,Unknown,2025 Toyota Vitz 1.0 XR Manual,Vitz,207004.38
+2024 Toyota Hilux,609990,2024,64743,autotrader.co.za,Unknown,2024 Toyota Hilux 2.4GD-6 Double Cab 4x4 Raider X Auto,Hilux,482687.38
+2023 Toyota Corolla Cross,369900,2023,38000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 XS,Corolla Cross,363046.8
+2024 Toyota Starlet Cross,297900,2024,19000,autotrader.co.za,Unknown,2024 Toyota Starlet Cross 1.5 XS Auto,Starlet,267830.03
+2025 Toyota Starlet,284900,2025,1500,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,285456.22
+2025 Toyota Land Cruiser,1349900,2025,105,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 4.2,Land Cruiser,1569644.0
+2023 Toyota Starlet,189900,2023,155000,autotrader.co.za,Unknown,2023 Toyota Starlet 1.5 Xi,Starlet,195156.19
+2020 Toyota Starlet,199800,2020,52000,autotrader.co.za,Unknown,2020 Toyota Starlet 1.4 XR,Starlet,232860.34
+2024 Toyota RAV4,569900,2024,37201,autotrader.co.za,Unknown,2024 Toyota RAV4 2.5 Hybrid GX-R E-Four,Rav4,587000.8
+2025 Toyota Hilux,859990,2025,20000,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab Legend 55,Hilux,555676.8
+2015 Toyota Fortuner,309800,2015,151814,autotrader.co.za,Unknown,2015 Toyota Fortuner 2.5D-4D,Fortuner,353538.06
+2025 Toyota Urban Cruiser,339900,2025,17500,autotrader.co.za,Unknown,2025 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,331247.75
+2022 Toyota Fortuner,659990,2022,80852,autotrader.co.za,Unknown,2022 Toyota Fortuner 2.8GD-6 4x4 VX,Fortuner,587801.0
+2021 Toyota Fortuner,509900,2021,173000,autotrader.co.za,Unknown,2021 Toyota Fortuner 2.8GD-6 VX,Fortuner,486367.1
+2025 Toyota RAV4,795000,2025,4500,autotrader.co.za,Unknown,2025 Toyota RAV4 2.5 VX AWD,Rav4,685479.25
+2023 Toyota Corolla Quest,249900,2023,57000,autotrader.co.za,Unknown,2023 Toyota Corolla Quest 1.8 Plus,Corolla,263910.34
+2018 Toyota Hilux,419990,2018,214128,autotrader.co.za,Unknown,2018 Toyota Hilux 2.8GD-6 Xtra Cab 4x4 Raider Auto,Hilux,317075.0
+2024 Toyota C-HR,499990,2024,13651,autotrader.co.za,Unknown,2024 Toyota C-HR 1.2T Luxury,C-Hr,443627.2
+2016 Toyota Corolla,199995,2016,49850,autotrader.co.za,Unknown,2016 Toyota Corolla 1.4D-4D Esteem,Corolla,196158.81
+2025 Toyota Fortuner,849900,2025,2500,autotrader.co.za,Unknown,2025 Toyota Fortuner 2.8GD-6 48v 4x4 Vx,Fortuner,786865.06
+2025 Toyota HiAce,559899,2025,1500,autotrader.co.za,Unknown,2025 Toyota HiAce 2.5D-4D Ses-Fikile 16-seater,Other,842606.25
+2025 Toyota Land Cruiser Prado,1350000,2025,15000,autotrader.co.za,Unknown,2025 Toyota Land Cruiser Prado 2.8GD TX,Land Cruiser,1457391.9
+2025 Toyota Starlet,269900,2025,23521,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,285120.6
+2025 Toyota Hilux,569995,2025,10000,autotrader.co.za,Unknown,2025 Toyota Hilux 2.4GD-6 Double Cab Raider Auto,Hilux,697393.56
+2017 Toyota Corolla Quest,159995,2017,137000,autotrader.co.za,Unknown,2017 Toyota Corolla Quest 1.6 auto,Corolla,176495.9
+2022 Toyota Fortuner,569900,2022,68693,autotrader.co.za,Unknown,2022 Toyota Fortuner 2.8GD-6,Fortuner,590215.9
+2025 Toyota Hilux,699900,2025,10503,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab Legend Auto,Hilux,624039.2
+2023 Toyota Land Cruiser 300,1399995,2023,50000,autotrader.co.za,Unknown,2023 Toyota Land Cruiser 300 3.3D GX-R,Land Cruiser,1373457.4
+2024 Toyota RAV4,579900,2024,27033,autotrader.co.za,Unknown,2024 Toyota RAV4 2.5 Hybrid GX-R E-Four,Rav4,630045.8
+2017 Toyota Etios,159900,2017,114894,autotrader.co.za,Unknown,2017 Toyota Etios Sedan 1.5 Sprint,Etios,153988.4
+2018 Toyota Fortuner,379900,2018,138300,autotrader.co.za,Unknown,2018 Toyota Fortuner 2.4GD-6,Fortuner,426668.28
+2018 Toyota Quantum,439950,2018,157000,autotrader.co.za,Unknown,2018 Toyota Quantum 2.7 GL 14-Seater Bus,Quantum,354377.6
+2022 Toyota Starlet,229900,2022,42000,autotrader.co.za,Unknown,2022 Toyota Starlet 1.4 XR,Starlet,223080.02
+2022 Toyota Land Cruiser Prado,979900,2022,83000,autotrader.co.za,Unknown,2022 Toyota Land Cruiser Prado 2.8GD VX-L,Land Cruiser,1233442.8
+2022 Toyota Hilux,669900,2022,120200,autotrader.co.za,Unknown,2022 Toyota Hilux 2.8GD-6 Double Cab Legend Auto,Hilux,534777.06
+2021 Toyota RAV4,399900,2021,104500,autotrader.co.za,Unknown,2021 Toyota RAV4 2.0 GX Auto,Rav4,330247.22
+2022 Toyota Urban Cruiser,189995,2022,94700,autotrader.co.za,Unknown,2022 Toyota Urban Cruiser 1.5 XS,Urban Cruiser,225507.44
+2022 Toyota HiAce,569900,2022,102000,autotrader.co.za,Unknown,2022 Toyota HiAce 2.5D-4D bus 14-seater GL,Other,560945.4
+2021 Toyota Fortuner,624900,2021,91169,autotrader.co.za,Unknown,2021 Toyota Fortuner 2.8GD-6 4x4 VX,Fortuner,546029.0
+2015 Toyota Land Cruiser 79,449900,2015,210695,autotrader.co.za,Unknown,2015 Toyota Land Cruiser 79 4.0 V6 Single Cab,Land Cruiser,581455.9
+2024 Toyota Corolla Cross,449900,2024,10500,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Hybrid XR,Corolla Cross,413709.53
+2022 Toyota C-HR,389899,2022,21630,autotrader.co.za,Unknown,2022 Toyota C-HR 1.2T Luxury,C-Hr,431358.72
+2019 Toyota Fortuner,449900,2019,145847,autotrader.co.za,Unknown,2019 Toyota Fortuner 2.8GD-6 Auto,Fortuner,430650.84
+2021 Toyota Starlet,209900,2021,68150,autotrader.co.za,Unknown,2021 Toyota Starlet 1.4 Xi,Starlet,223203.28
+2022 Toyota Urban Cruiser,229900,2022,95193,autotrader.co.za,Unknown,2022 Toyota Urban Cruiser 1.5 XR,Urban Cruiser,225507.44
+2025 Toyota Corolla Cross,349895,2025,11829,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 Xi,Corolla Cross,444957.34
+2024 Toyota Land Cruiser 79,1349950,2024,985,autotrader.co.za,Unknown,2024 Toyota Land Cruiser 79 Land Cruiser 79 4.2D,Land Cruiser,1483961.2
+2022 Toyota Corolla Cross,334900,2022,65000,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 XR,Corolla Cross,329139.06
+2024 Toyota Starlet,229995,2024,18055,autotrader.co.za,Unknown,2024 Toyota Starlet 1.5 Xi,Starlet,269302.84
+2025 Toyota Corolla Cross,359901,2025,12532,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 Xi,Corolla Cross,429079.6
+2023 Toyota Corolla Cross,459900,2023,37000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 Hybrid Gr-sport,Corolla Cross,363046.8
+2022 Toyota Corolla Cross,359900,2022,76000,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 XR,Corolla Cross,303337.4
+2019 Toyota Fortuner,449995,2019,95859,autotrader.co.za,Unknown,2019 Toyota Fortuner 2.4GD-6 Auto,Fortuner,455151.4
+2017 Toyota Aygo,145000,2017,40000,autotrader.co.za,Unknown,2017 Toyota Aygo 1.0 X-Play,Other,285894.0
+2025 Toyota Hilux,525474,2025,82776,autotrader.co.za,Unknown,2025 Toyota Hilux 2.4GD-6 Double Cab Raider Auto,Hilux,578729.6
+2023 Toyota Corolla Cross,379800,2023,52000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 GR-Sport,Corolla Cross,358288.56
+2025 Toyota Urban Cruiser,399900,2025,638,autotrader.co.za,Unknown,2025 Toyota Urban Cruiser 1.5 XR Manual,Urban Cruiser,346467.53
+2019 Toyota Fortuner,419900,2019,159097,autotrader.co.za,Unknown,2019 Toyota Fortuner 2.8GD-6 Auto,Fortuner,432569.38
+2025 Toyota Hilux,1099900,2025,1500,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab 4x4 GR-Sport,Hilux,773174.25
+2018 Toyota Yaris,184990,2018,111000,autotrader.co.za,Unknown,2018 Toyota Yaris 1.5 XS,Yaris,162410.25
+2022 Toyota Hilux,749995,2022,32000,autotrader.co.za,Unknown,2022 Toyota Hilux 4.0 V6 Double Cab 4x4 Legend,Hilux,698947.0
+2020 Toyota Fortuner,479900,2020,58000,autotrader.co.za,Unknown,2020 Toyota Fortuner 2.4GD-6 Auto,Fortuner,525499.4
+2021 Toyota Agya,179950,2021,89700,autotrader.co.za,Unknown,2021 Toyota Agya 1.0,Agya,191069.64
+2021 Toyota Land Cruiser 300,1549900,2021,39000,autotrader.co.za,Unknown,2021 Toyota Land Cruiser 300 3.5T ZX,Land Cruiser,1309027.6
+2024 Toyota Land Cruiser 79,999900,2024,31000,autotrader.co.za,Unknown,2024 Toyota Land Cruiser 79 4.0 V6 Double Cab,Land Cruiser,1486754.5
+2015 Toyota Land Cruiser Prado,499900,2015,199000,autotrader.co.za,Unknown,2015 Toyota Land Cruiser Prado 3.0DT VX,Land Cruiser,581455.9
+2024 Toyota Land Cruiser Prado,1420800,2024,34859,autotrader.co.za,Unknown,2024 Toyota Land Cruiser Prado 2.8GD VX-R,Land Cruiser,1444948.8
+2015 Toyota Corolla,199000,2015,131000,autotrader.co.za,Unknown,2015 Toyota Corolla 1.6 Prestige,Corolla,164889.6
+2025 Toyota Hilux,829900,2025,6200,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab 4x4 Legend Auto,Hilux,817420.5
+2024 Toyota Starlet Cross,299900,2024,36143,autotrader.co.za,Unknown,2024 Toyota Starlet Cross 1.5 XR Manual,Starlet,261393.72
+2025 Toyota Hilux,359850,2025,31811,autotrader.co.za,Unknown,2025 Toyota Hilux 2.4GD Single Cab S (Aircon),Hilux,595230.3
+2023 Toyota Fortuner,599800,2023,66030,autotrader.co.za,Unknown,2023 Toyota Fortuner 2.8GD-6 4x4,Fortuner,594428.3
+2024 Toyota Hilux,539990,2024,87010,autotrader.co.za,Unknown,2024 Toyota Hilux 2.4GD-6 Double Cab 4x4 Raider,Hilux,514903.28
+2018 Toyota Fortuner,419900,2018,97200,autotrader.co.za,Unknown,2018 Toyota Fortuner 2.4GD-6,Fortuner,439973.12
+2025 Toyota Land Cruiser 79,1139900,2025,550,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 79 2.8GD-6 Double Cab,Land Cruiser,1537187.6
+2018 Toyota Hilux,549800,2018,155500,autotrader.co.za,Unknown,2018 Toyota Hilux 2.8GD-6 Double Cab 4x4 Raider Auto,Hilux,437469.56
+2021 Toyota Hilux,469950,2021,52800,autotrader.co.za,Unknown,2021 Toyota Hilux 2.4GD-6 Xtra Cab Raider Auto,Hilux,524438.44
+2025 Toyota Land Cruiser 79,1549950,2025,23059,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 79 2.8GD-6 Double Cab,Land Cruiser,1451821.5
+2025 Toyota Fortuner,649900,2025,7500,autotrader.co.za,Unknown,2025 Toyota Fortuner 2.4GD-6 Manual,Fortuner,799542.75
+2019 Toyota Corolla,229900,2019,134000,autotrader.co.za,Unknown,2019 Toyota Corolla 1.6 Prestige Auto,Corolla,198602.7
+2021 Toyota Hilux,699900,2021,87275,autotrader.co.za,Unknown,2021 Toyota Hilux 2.8GD-6 Double Cab 4x4 Legend RS Auto,Hilux,515243.12
+2025 Toyota Corolla Cross,434900,2025,21500,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 HEV XS,Corolla Cross,404717.5
+2024 Toyota Hilux,599900,2024,81547,autotrader.co.za,Unknown,2024 Toyota Hilux 2.4GD-6 Double Cab 4x4 Raider X Auto,Hilux,526400.75
+2022 Toyota Urban Cruiser,199900,2022,95600,autotrader.co.za,Unknown,2022 Toyota Urban Cruiser 1.5 XS,Urban Cruiser,225507.44
+2024 Toyota Starlet,229000,2024,45892,autotrader.co.za,Unknown,2024 Toyota Starlet 1.5 Xi,Starlet,243019.78
+2023 Toyota Corolla Cross,389900,2023,16000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 XR,Corolla Cross,397081.25
+2025 Toyota Fortuner,829900,2025,8375,autotrader.co.za,Unknown,2025 Toyota Fortuner 2.8GD-6 4x4 VX,Fortuner,787420.75
+2018 Toyota Fortuner,399900,2018,160000,autotrader.co.za,Unknown,2018 Toyota Fortuner 2.4GD-6 Auto,Fortuner,426222.38
+Toyota Fortuner,799900,2025,20250,cars.co.za,Gauteng,Toyota Fortuner,Fortuner,753884.7
+2024 Toyota Urban Cruiser,339900,2024,26000,autotrader.co.za,Unknown,2024 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,323337.06
+2025 Toyota Starlet,232900,2025,23641,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 Xi,Starlet,285120.6
+2018 Toyota Land Cruiser 200,1269900,2018,125000,autotrader.co.za,Unknown,2018 Toyota Land Cruiser 200 4.5D-4D V8 VX-R,Land Cruiser,921379.4
+2022 Toyota Starlet,229950,2022,80026,autotrader.co.za,Unknown,2022 Toyota Starlet 1.4 XR,Starlet,250287.88
+2017 Toyota Etios,159990,2017,83000,autotrader.co.za,Unknown,2017 Toyota Etios hatch 1.5 Sprint,Etios,152222.78
+2017 Toyota Corolla,219995,2017,88000,autotrader.co.za,Unknown,2017 Toyota Corolla 1.8 Exclusive,Corolla,188290.22
+2024 Toyota Hilux,759900,2024,45000,autotrader.co.za,Unknown,2024 Toyota Hilux 2.8GD-6 48V Double Cab 4x4 Raider,Hilux,503350.4
+2025 Toyota Corolla Cross,429899,2025,6500,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 XR,Corolla Cross,471554.66
+2024 Toyota Corolla Cross,359900,2024,30000,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Xi,Corolla Cross,382305.22
+2025 Toyota Starlet,259895,2025,17910,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,274473.97
+2023 Toyota Urban Cruiser,249990,2023,60000,autotrader.co.za,Unknown,2023 Toyota Urban Cruiser 1.5 XS,Urban Cruiser,279038.97
+2025 Toyota Land Cruiser 79,999990,2025,1999,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 79 2.8GD-6 Single Cab,Land Cruiser,1298699.0
+2019 Toyota Hilux,349900,2019,170800,autotrader.co.za,Unknown,2019 Toyota Hilux 2.4GD-6 SRX,Hilux,430484.0
+2025 Toyota Hilux,769990,2025,6200,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab Legend Auto,Hilux,817420.5
+2016 Toyota RAV4,239900,2016,115000,autotrader.co.za,Unknown,2016 Toyota RAV4 2.0 GX,Rav4,266022.2
+2024 Toyota Land Cruiser 300,1899990,2024,50000,autotrader.co.za,Unknown,2024 Toyota Land Cruiser 300 3.3D GR-Sport,Land Cruiser,1425786.6
+2024 Toyota Urban Cruiser,347900,2024,36584,autotrader.co.za,Unknown,2024 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,319869.25
+2020 Toyota Etios,124999,2020,142000,autotrader.co.za,Unknown,2020 Toyota Etios Hatch 1.5 Xi,Etios,178656.9
+2021 Toyota Land Cruiser 300,1389900,2021,113425,autotrader.co.za,Unknown,2021 Toyota Land Cruiser 300 3.5T ZX,Land Cruiser,1070512.9
+2023 Toyota Fortuner,599999,2023,76500,autotrader.co.za,Unknown,2023 Toyota Fortuner 2.4GD-6 4x4,Fortuner,561022.1
+2024 Toyota Fortuner,589900,2024,72000,autotrader.co.za,Unknown,2024 Toyota Fortuner 2.4GD-6 4x4,Fortuner,595063.8
+2019 Toyota Land Cruiser 200,1349000,2019,76000,autotrader.co.za,Unknown,2019 Toyota Land Cruiser 200 4.5D-4D V8 VX-R,Land Cruiser,1291312.9
+2023 Toyota Land Cruiser 300,1499900,2023,21000,autotrader.co.za,Unknown,2023 Toyota Land Cruiser 300 3.3D GX-R,Land Cruiser,1607770.2
+2021 Toyota Corolla,299800,2021,33000,autotrader.co.za,Unknown,2021 Toyota Corolla 1.8 XS,Corolla,231718.86
+2019 Toyota Yaris,209995,2019,137000,autotrader.co.za,Unknown,2019 Toyota Yaris 1.5 XS,Yaris,201795.1
+2017 Toyota RAV4,239900,2017,141000,autotrader.co.za,Unknown,2017 Toyota RAV4 2.0 GX,Rav4,263097.6
+2021 Toyota GR Supra,959990,2021,26891,autotrader.co.za,Unknown,2021 Toyota GR Supra 3.0T,Other,807216.1
+2024 Toyota Fortuner,579950,2024,65586,autotrader.co.za,Unknown,2024 Toyota Fortuner 2.4GD-6 4x4,Fortuner,586840.44
+2023 Toyota Land Cruiser 79,1219900,2023,68505,autotrader.co.za,Unknown,2023 Toyota Land Cruiser 79 4.5D-4D LX V8 Double Cab,Land Cruiser,1234567.0
+2025 Toyota Starlet,279900,2025,3000,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,309813.62
+2024 Toyota Vitz,179700,2024,31000,autotrader.co.za,Unknown,2024 Toyota Vitz 1.0 XR Manual,Vitz,201582.7
+2020 Toyota Hilux,349500,2020,151000,autotrader.co.za,Unknown,2020 Toyota Hilux 2.4GD-6 Xtra cab SRX,Hilux,452548.84
+2023 Toyota Hilux,659000,2023,55000,autotrader.co.za,Unknown,2023 Toyota Hilux 2.8GD-6 Double Cab Legend RS Auto,Hilux,549923.25
+2025 Toyota Corolla Quest,269890,2025,52321,autotrader.co.za,Unknown,2025 Toyota Corolla Quest 1.8 Plus,Corolla,355217.97
+2025 Toyota Starlet Cross,309995,2025,24815,autotrader.co.za,Unknown,2025 Toyota Starlet Cross 1.5 XS Manual,Starlet,273410.94
+2021 Toyota Fortuner,529950,2021,99000,autotrader.co.za,Unknown,2021 Toyota Fortuner 2.8GD-6,Fortuner,543122.6
+2025 Toyota Vitz,205990,2025,11256,autotrader.co.za,Unknown,2025 Toyota Vitz 1.0 XR Manual,Vitz,202909.36
+2015 Toyota Land Cruiser 79,639900,2015,188000,autotrader.co.za,Unknown,2015 Toyota Land Cruiser 79 4.5D-4D LX V8,Land Cruiser,609696.4
+2021 Toyota RAV4,369900,2021,77026,autotrader.co.za,Unknown,2021 Toyota RAV4 2.0 GX Auto,Rav4,348713.28
+2025 Toyota Corolla Cross,469900,2025,2800,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 HEV XR,Corolla Cross,431130.56
+2025 Toyota Urban Cruiser,309900,2025,10500,autotrader.co.za,Unknown,2025 Toyota Urban Cruiser 1.5 XS,Urban Cruiser,334027.16
+2024 Toyota Hilux,859900,2024,29324,autotrader.co.za,Unknown,2024 Toyota Hilux 2.8GD-6 Double Cab 4x4 GR-Sport,Hilux,543899.5
+2023 Toyota Hilux,679495,2023,68000,autotrader.co.za,Unknown,2023 Toyota Hilux 2.8GD-6 Double Cab 4x4 Raider Auto,Hilux,538872.5
+2024 Toyota Vitz,184995,2024,45000,autotrader.co.za,Unknown,2024 Toyota Vitz 1.0 XR Manual,Vitz,188947.3
+2023 Toyota Urban Cruiser,269995,2023,69000,autotrader.co.za,Unknown,2023 Toyota Urban Cruiser 1.5 XS,Urban Cruiser,280197.4
+2024 Toyota Fortuner,699900,2024,10000,autotrader.co.za,Unknown,2024 Toyota Fortuner 2.8GD-6,Fortuner,744397.25
+2022 Toyota Hilux,499950,2022,64750,autotrader.co.za,Unknown,2022 Toyota Hilux 2.4GD-6 Double Cab Raider,Hilux,509485.0
+2015 Toyota Fortuner,399900,2015,119000,autotrader.co.za,Unknown,2015 Toyota Fortuner 3.0D-4D Auto,Fortuner,365657.88
+2017 Toyota RAV4,269990,2017,153089,autotrader.co.za,Unknown,2017 Toyota RAV4 2.0 GX Auto,Rav4,282065.03
+2020 Toyota Hilux,499900,2020,138840,autotrader.co.za,Unknown,2020 Toyota Hilux 2.8GD-6 Xtra Cab Legend Auto,Hilux,452332.22
+2016 Toyota Corolla,229999,2016,50100,autotrader.co.za,Unknown,2016 Toyota Corolla 1.8 Exclusive auto,Corolla,187135.7
+2025 Toyota Hilux,849900,2025,7100,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab 4x4 Legend Auto,Hilux,753800.3
+2020 Toyota Corolla Quest,219950,2020,81300,autotrader.co.za,Unknown,2020 Toyota Corolla Quest 1.8 Plus,Corolla,214326.56
+2022 Toyota Urban Cruiser,229990,2022,155000,autotrader.co.za,Unknown,2022 Toyota Urban Cruiser 1.5 Xi,Urban Cruiser,196506.05
+2018 Toyota Corolla,227880,2018,112677,autotrader.co.za,Unknown,2018 Toyota Corolla 1.4D-4D Prestige,Corolla,193661.08
+2024 Toyota Fortuner,564900,2024,47064,autotrader.co.za,Unknown,2024 Toyota Fortuner 2.4GD-6 Auto,Fortuner,652740.06
+2024 Toyota Starlet,252900,2024,24470,autotrader.co.za,Unknown,2024 Toyota Starlet 1.5 XS Auto,Starlet,263524.16
+2024 Toyota Starlet,244990,2024,40000,autotrader.co.za,Unknown,2024 Toyota Starlet 1.5 XS Manual,Starlet,250182.17
+2024 Toyota Urban Cruiser,334800,2024,25000,autotrader.co.za,Unknown,2024 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,325760.7
+2024 Toyota Starlet,234900,2024,28000,autotrader.co.za,Unknown,2024 Toyota Starlet 1.5 Xi,Starlet,263431.66
+2017 Toyota Land Cruiser 79,569990,2017,221180,autotrader.co.za,Unknown,2017 Toyota Land Cruiser 79 4.0 V6 Double Cab,Land Cruiser,770731.0
+2025 Toyota Starlet,269900,2025,19800,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,278350.62
+2022 Toyota Land Cruiser Prado,889900,2022,118000,autotrader.co.za,Unknown,2022 Toyota Land Cruiser Prado 2.8GD VX-L,Land Cruiser,1072250.4
+2020 Toyota Land Cruiser 200,1299990,2020,184000,autotrader.co.za,Unknown,2020 Toyota Land Cruiser 200 4.5D-4D V8 VX-R,Land Cruiser,923521.6
+2025 Toyota Starlet,289900,2025,25000,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XR Auto,Starlet,274457.44
+2024 Toyota Corolla Cross,359000,2024,42594,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Hybrid XS,Corolla Cross,381518.7
+2018 Toyota Hilux,449990,2018,217813,autotrader.co.za,Unknown,2018 Toyota Hilux 2.8GD-6 Xtra cab 4x4 Raider,Hilux,317075.0
+2025 Toyota RAV4,899000,2025,7000,autotrader.co.za,Unknown,2025 Toyota RAV4 2.5 Plug-in Hybrid E-four,Rav4,684737.56
+2025 Toyota Land Cruiser 79,1899800,2025,10000,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 79 4.5D-4D LX V8 Double Cab,Land Cruiser,1576923.0
+2023 Toyota Hilux,464995,2023,78000,autotrader.co.za,Unknown,2023 Toyota Hilux 2.8GD-6 Xtra Cab 4x4 Legend Auto,Hilux,517487.03
+2020 Toyota Quantum,599995,2020,101000,autotrader.co.za,Unknown,2020 Toyota Quantum 2.8 SLWB Bus 14-Seater GL,Quantum,566041.75
+2023 Toyota Land Cruiser 79,1299950,2023,136100,autotrader.co.za,Unknown,2023 Toyota Land Cruiser 79 4.5D-4D LX V8 Double Cab,Land Cruiser,995269.06
+2024 Toyota Corolla Cross,414990,2024,32000,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 GR-Sport,Corolla Cross,380108.75
+2022 Toyota Corolla Quest,249800,2022,89277,autotrader.co.za,Unknown,2022 Toyota Corolla Quest 1.8 Plus Auto,Corolla,267010.47
+2024 Toyota Vitz,209000,2024,3556,autotrader.co.za,Unknown,2024 Toyota Vitz 1.0 XR Auto,Vitz,208237.61
+2025 Toyota Starlet,284900,2025,2540,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,285672.12
+Toyota Hilux,869900,2025,20250,cars.co.za,Gauteng,Toyota Hilux,Hilux,555676.8
+2024 Toyota RAV4,599999,2024,27870,autotrader.co.za,Unknown,2024 Toyota RAV4 2.5 Hybrid GX-R E-Four,Rav4,630514.56
+2025 Toyota Land Cruiser Prado,1579900,2025,1641,autotrader.co.za,Unknown,2025 Toyota Land Cruiser Prado 2.8GD VX-R,Land Cruiser,1298699.0
+2025 Toyota Starlet,264950,2025,43600,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,268679.8
+2019 Toyota Hilux,249900,2019,421853,autotrader.co.za,Unknown,2019 Toyota Hilux 2.4GD-6 4x4 SR,Hilux,357777.12
+2022 Toyota Corolla Cross,329900,2022,59200,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 Hybrid XS,Corolla Cross,333555.2
+2025 Toyota Hilux,739900,2025,5000,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab Raider auto,Hilux,654377.4
+2025 Toyota Fortuner,649900,2025,27000,autotrader.co.za,Unknown,2025 Toyota Fortuner 2.4GD-6 Auto,Fortuner,696104.3
+2016 Toyota Corolla,135000,2016,133690,autotrader.co.za,Unknown,2016 Toyota Corolla 1.6 Prestige,Corolla,172221.12
+2024 Toyota Corolla Cross,379900,2024,53000,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 XS,Corolla Cross,380104.94
+2024 Toyota Hilux,409900,2024,42685,autotrader.co.za,Unknown,2024 Toyota Hilux 2.4GD-6 Single Cab SR,Hilux,545065.44
+2020 Toyota Fortuner,499900,2020,160997,autotrader.co.za,Unknown,2020 Toyota Fortuner 2.8GD-6 4x4 Auto,Fortuner,485323.03
+2019 Toyota RAV4,384950,2019,51406,autotrader.co.za,Unknown,2019 Toyota RAV4 2.0 GX Auto,Rav4,376532.72
+2022 Toyota Hilux,539995,2022,202000,autotrader.co.za,Unknown,2022 Toyota Hilux 2.8GD-6 Double Cab Legend Auto,Hilux,447350.34
+2023 Toyota Land Cruiser 79,1679900,2023,60000,autotrader.co.za,Unknown,2023 Toyota Land Cruiser 79 4.5D-4D LX V8 Double Cab,Land Cruiser,1311422.8
+2023 Toyota Fortuner,649950,2023,42810,autotrader.co.za,Unknown,2023 Toyota Fortuner 2.8GD-6,Fortuner,648578.1
+2022 Toyota Land Cruiser 79,649999,2022,152000,autotrader.co.za,Unknown,2022 Toyota Land Cruiser 79 4.0 V6,Land Cruiser,920047.56
+2020 Toyota Fortuner,459900,2020,175000,autotrader.co.za,Unknown,2020 Toyota Fortuner 2.8GD-6 Epic,Fortuner,468810.94
+2022 Toyota Quantum,849995,2022,91000,autotrader.co.za,Unknown,2022 Toyota Quantum 2.8 LWB Bus 6-seater VX Premium,Quantum,738557.56
+2017 Toyota Fortuner,399900,2017,154210,autotrader.co.za,Unknown,2017 Toyota Fortuner 2.4GD-6 Auto,Fortuner,394835.44
+2017 Toyota Land Cruiser Prado,729900,2017,109000,autotrader.co.za,Unknown,2017 Toyota Land Cruiser Prado 3.0DT VX,Land Cruiser,1001762.7
+2022 Toyota Hilux,329900,2022,99000,autotrader.co.za,Unknown,2022 Toyota Hilux 2.4GD S (Aircon),Hilux,485620.47
+2021 Toyota Land Cruiser Prado,1029900,2021,55000,autotrader.co.za,Unknown,2021 Toyota Land Cruiser Prado 2.8GD VX-L,Land Cruiser,1178492.5
+2021 Toyota Urban Cruiser,249995,2021,88321,autotrader.co.za,Unknown,2021 Toyota Urban Cruiser 1.5 XS Auto,Urban Cruiser,235685.95
+2017 Toyota 86,269999,2017,118000,autotrader.co.za,Unknown,2017 Toyota 86 2.0 standard,Other,532534.25
+2024 Toyota Corolla Cross,379990,2024,30078,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Xi,Corolla Cross,382305.22
+2022 Toyota Fortuner,569900,2022,68965,autotrader.co.za,Unknown,2022 Toyota Fortuner 2.4GD-6 4x4,Fortuner,590215.9
+2022 Toyota Land Cruiser 300,2149900,2022,57000,autotrader.co.za,Unknown,2022 Toyota Land Cruiser 300 3.3D GX-R,Land Cruiser,1211971.4
+2024 Toyota Vitz,169990,2024,10113,autotrader.co.za,Unknown,2024 Toyota Vitz 1.0,Vitz,214700.05
+2024 Toyota Fortuner,669900,2024,41214,autotrader.co.za,Unknown,2024 Toyota Fortuner 2.8GD-6,Fortuner,642477.25
+2025 Toyota Hilux,979900,2025,6000,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab 4x4 GR-Sport,Hilux,817420.5
+2023 Toyota Corolla Cross,429900,2023,26000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 GR Sport / GR-S,Corolla Cross,387718.03
+2025 Toyota Corolla Cross,469995,2025,9500,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 HEV XR,Corolla Cross,442572.34
+2021 Toyota Fortuner,549900,2021,103340,autotrader.co.za,Unknown,2021 Toyota Fortuner 2.8GD-6 4x4,Fortuner,550218.8
+2019 Toyota Avanza,239995,2019,127000,autotrader.co.za,Unknown,2019 Toyota Avanza 1.5 SX,Avanza,246382.61
+2022 Toyota Agya,194950,2022,65500,autotrader.co.za,Unknown,2022 Toyota Agya 1.0 Auto (Audio),Agya,149153.12
+2022 Toyota Hilux,379950,2022,83000,autotrader.co.za,Unknown,2022 Toyota Hilux 2.0 (Aircon),Hilux,564734.75
+2020 Toyota Yaris,348888,2020,24000,autotrader.co.za,Unknown,2020 Toyota Yaris 1.5 S,Yaris,437408.75
+2025 Toyota Hilux,719800,2025,19000,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab 4x4 Raider Auto,Hilux,555676.8
+2023 Toyota Land Cruiser Prado,1049900,2023,75000,autotrader.co.za,Unknown,2023 Toyota Land Cruiser Prado 2.8GD VX-L,Land Cruiser,1154566.2
+2025 Toyota Urban Cruiser,339800,2025,9957,autotrader.co.za,Unknown,2025 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,361883.94
+2019 Toyota RAV4,299995,2019,151000,autotrader.co.za,Unknown,2019 Toyota RAV4 2.0 GX Auto,Rav4,335793.56
+2017 Toyota Hilux,449900,2017,175146,autotrader.co.za,Unknown,2017 Toyota Hilux 4.0 V6 Double Cab 4x4 Raider,Hilux,396965.84
+2025 Toyota Corolla Cross,399000,2025,19364,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 XS,Corolla Cross,428651.66
+2018 Toyota Hilux,399900,2018,196319,autotrader.co.za,Unknown,2018 Toyota Hilux 2.8GD-6 Double Cab Raider,Hilux,408716.28
+2022 Toyota Fortuner,599995,2022,76000,autotrader.co.za,Unknown,2022 Toyota Fortuner 2.8GD-6 VX,Fortuner,554899.7
+2018 Toyota Hilux,399900,2018,140000,autotrader.co.za,Unknown,2018 Toyota Hilux 2.4GD-6 Xtra cab SRX,Hilux,422056.62
+2024 Toyota Hilux,600550,2024,75698,autotrader.co.za,Unknown,2024 Toyota Hilux 2.4GD-6 Double Cab 4x4 Raider X Auto,Hilux,531593.2
+2025 Toyota Corolla Cross,439990,2025,11000,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 XR,Corolla Cross,433143.84
+2021 Toyota C-HR,349995,2021,79913,autotrader.co.za,Unknown,2021 Toyota C-HR 1.2T Plus Auto,C-Hr,313655.0
+2025 Toyota Rumion,359950,2025,100,autotrader.co.za,Unknown,2025 Toyota Rumion 1.5 S,Rumion,364112.62
+2016 Toyota Fortuner,410000,2016,100691,autotrader.co.za,Unknown,2016 Toyota Fortuner 2.8GD-6 Auto,Fortuner,398208.78
+2025 Toyota Starlet Cross,334900,2025,17000,autotrader.co.za,Unknown,2025 Toyota Starlet Cross 1.5 XS Auto,Starlet,274473.97
+2025 Toyota Starlet,259990,2025,11581,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XR Auto,Starlet,278462.3
+2023 Toyota Fortuner,589900,2023,85740,autotrader.co.za,Unknown,2023 Toyota Fortuner 2.8GD-6 4x4,Fortuner,567335.4
+2024 Toyota Corolla Cross,349900,2024,21500,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Xi,Corolla Cross,390707.78
+2024 Toyota Corolla Cross,519000,2024,11000,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Hybrid Gr-sport,Corolla Cross,412350.25
+2023 Toyota Land Cruiser 300,1699995,2023,48260,autotrader.co.za,Unknown,2023 Toyota Land Cruiser 300 3.3D ZX,Land Cruiser,1480721.4
+2023 Toyota Quantum,599800,2023,184000,autotrader.co.za,Unknown,2023 Toyota Quantum 2.8 LWB Bus 11-Seater GL,Quantum,442903.34
+2019 Toyota Quantum,209000,2019,271441,autotrader.co.za,Unknown,2019 Toyota Quantum 2.7 Sesfikile,Quantum,424544.88
+2023 Toyota Corolla Cross,419950,2023,16820,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 GR-Sport,Corolla Cross,396262.44
+2025 Toyota Rumion,419950,2025,1522,autotrader.co.za,Unknown,2025 Toyota Rumion 1.5 TX Auto,Rumion,339143.06
+2024 Toyota Corolla Cross,394990,2024,18000,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Hybrid XS,Corolla Cross,408098.34
+2020 Toyota Hilux,349800,2020,140508,autotrader.co.za,Unknown,2020 Toyota Hilux 2.4GD-6 SRX,Hilux,464258.8
+2019 Toyota Yaris,239900,2019,88656,autotrader.co.za,Unknown,2019 Toyota Yaris 1.5 XS,Yaris,200893.03
+2025 Toyota HiAce,689900,2025,9807,autotrader.co.za,Unknown,2025 Toyota HiAce 2.5D-4D bus 14-seater GL,Other,686134.4
+2025 Toyota Quantum,819995,2025,31998,autotrader.co.za,Unknown,2025 Toyota Quantum 2.8 SLWB Bus 14-seater GL Auto,Quantum,700485.0
+2022 Toyota Land Cruiser Prado,949900,2022,62000,autotrader.co.za,Unknown,2022 Toyota Land Cruiser Prado 2.8GD VX,Land Cruiser,1240639.8
+2021 Toyota Land Cruiser 79,699995,2021,172000,autotrader.co.za,Unknown,2021 Toyota Land Cruiser 79 Land Cruiser 79 4.5D-4D LX V8,Land Cruiser,951735.56
+2024 Toyota Fortuner,549900,2024,88215,autotrader.co.za,Unknown,2024 Toyota Fortuner 2.4GD-6 Auto,Fortuner,542679.0
+2024 Toyota Corolla Cross,464900,2024,6137,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Hybrid Gr-sport,Corolla Cross,438285.53
+2023 Toyota Land Cruiser 76,1199900,2023,31000,autotrader.co.za,Unknown,2023 Toyota Land Cruiser 76 4.5D-4D LX V8 Station Wagon,Land Cruiser,1493409.0
+2020 Toyota Starlet,229900,2020,30000,autotrader.co.za,Unknown,2020 Toyota Starlet 1.4 XS Auto,Starlet,252840.7
+2024 Toyota Starlet,238900,2024,10500,autotrader.co.za,Unknown,2024 Toyota Starlet 1.5 Xi,Starlet,277315.06
+Toyota Corolla Cross,374900,2025,20259,cars.co.za,Gauteng,Toyota Corolla Cross,Corolla Cross,414557.72
+2017 Toyota RAV4,299950,2017,105000,autotrader.co.za,Unknown,2017 Toyota RAV4 2.0 GX,Rav4,262512.97
+2025 Toyota Urban Cruiser,319900,2025,4000,autotrader.co.za,Unknown,2025 Toyota Urban Cruiser 1.5 XS,Urban Cruiser,339058.5
+2020 Toyota Avanza,200000,2020,72000,autotrader.co.za,Unknown,2020 Toyota Avanza 1.5 SX,Avanza,216220.19
+2018 Toyota Hilux,249900,2018,162900,autotrader.co.za,Unknown,2018 Toyota Hilux 2.0 (Aircon),Hilux,424793.84
+2020 Toyota RAV4,449900,2020,79850,autotrader.co.za,Unknown,2020 Toyota RAV4 2.0 VX,Rav4,337190.53
+2017 Toyota Hilux,430000,2017,117795,autotrader.co.za,Unknown,2017 Toyota Hilux 2.8GD-6 Double Cab Raider auto,Hilux,417084.9
+2020 Toyota Hilux,539800,2020,178000,autotrader.co.za,Unknown,2020 Toyota Hilux 2.8GD-6 Double Cab Legend 50 Auto,Hilux,442383.28
+2025 Toyota Rumion,369900,2025,78000,autotrader.co.za,Unknown,2025 Toyota Rumion 1.5 TX Auto,Rumion,331781.06
+2022 Toyota Corolla Cross,389000,2022,43383,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 XR,Corolla Cross,342367.2
+2021 Toyota Quantum,399900,2021,164500,autotrader.co.za,Unknown,2021 Toyota Quantum 2.8 LWB Panel Van,Quantum,450327.1
+2023 Toyota Corolla Quest,239995,2023,33464,autotrader.co.za,Unknown,2023 Toyota Corolla Quest 1.8 Plus,Corolla,264020.9
+2023 Toyota Land Cruiser 79,1299900,2023,69000,autotrader.co.za,Unknown,2023 Toyota Land Cruiser 79 4.5D-4D LX V8 Double Cab,Land Cruiser,1239143.8
+2019 Toyota Hilux,409900,2019,169800,autotrader.co.za,Unknown,2019 Toyota Hilux 2.8GD-6 Xtra cab Raider auto,Hilux,426355.44
+2022 Toyota Starlet,249900,2022,50000,autotrader.co.za,Unknown,2022 Toyota Starlet 1.5 XR Auto,Starlet,214471.88
+Toyota Corolla Cross,494400,2025,20250,cars.co.za,Gauteng,Toyota Corolla Cross,Corolla Cross,421314.56
+2023 Toyota Corolla Quest,298500,2023,92300,autotrader.co.za,Unknown,2023 Toyota Corolla Quest 1.8 Exclusive auto,Corolla,246885.8
+2025 Toyota Starlet,309900,2025,7380,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XR Auto,Starlet,296300.38
+2024 Toyota Starlet,219900,2024,25841,autotrader.co.za,Unknown,2024 Toyota Starlet 1.5 Xi,Starlet,250665.34
+2022 Toyota Corolla,319900,2022,36124,autotrader.co.za,Unknown,2022 Toyota Corolla 1.8 Hybrid XS,Corolla,265786.94
+2021 Toyota Hilux,339900,2021,77500,autotrader.co.za,Unknown,2021 Toyota Hilux 2.0 S (Aircon),Hilux,534529.6
+2022 Toyota Fortuner,539995,2022,74000,autotrader.co.za,Unknown,2022 Toyota Fortuner 2.4GD-6 Auto,Fortuner,579761.3
+2023 Toyota Corolla Cross,409900,2023,15000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 Hybrid XR,Corolla Cross,397081.25
+2024 Toyota Vitz,189990,2024,20426,autotrader.co.za,Unknown,2024 Toyota Vitz 1.0 XR Manual,Vitz,194856.67
+2023 Toyota Quantum,489900,2023,237372,autotrader.co.za,Unknown,2023 Toyota Quantum 2.8 LWB Bus 11-Seater GL,Quantum,406061.38
+2020 Toyota C-HR,279500,2020,125089,autotrader.co.za,Unknown,2020 Toyota C-HR 1.2T Plus Auto,C-Hr,307821.53
+2022 Toyota Hilux,329950,2022,118000,autotrader.co.za,Unknown,2022 Toyota Hilux 2.4GD S (Aircon),Hilux,485436.47
+2025 Toyota Hilux,899950,2025,2383,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab 4x4 Legend 55,Hilux,631036.44
+2019 Toyota Fortuner,419800,2019,130000,autotrader.co.za,Unknown,2019 Toyota Fortuner 2.4GD-6 Auto,Fortuner,455028.34
+2022 Toyota Starlet,229900,2022,64889,autotrader.co.za,Unknown,2022 Toyota Starlet 1.5 XS Auto,Starlet,222607.89
+2021 Toyota Fortuner,629990,2021,78000,autotrader.co.za,Unknown,2021 Toyota Fortuner 2.8GD-6 4x4,Fortuner,583201.9
+2025 Toyota GR86,829900,2025,200,autotrader.co.za,Unknown,2025 Toyota GR86 Auto,Other,809938.25
+2025 Toyota Starlet Cross,280000,2025,2500,autotrader.co.za,Unknown,2025 Toyota Starlet Cross 1.5 XS Auto,Starlet,285672.12
+2023 Toyota Hilux,679899,2023,40048,autotrader.co.za,Unknown,2023 Toyota Hilux 2.8GD-6 Double Cab Legend Auto,Hilux,557894.6
+2024 Toyota Corolla Cross,379900,2024,41500,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 XR,Corolla Cross,381518.7
+2023 Toyota Urban Cruiser,275000,2023,15000,autotrader.co.za,Unknown,2023 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,301285.88
+2025 Toyota Hilux,479900,2025,10419,autotrader.co.za,Unknown,2025 Toyota Hilux 2.4GD-6 Single Cab Raider Manual,Hilux,624039.2
+2020 Toyota Fortuner,539900,2020,92000,autotrader.co.za,Unknown,2020 Toyota Fortuner 2.8GD-6 4x4 Epic,Fortuner,491688.88
+2025 Toyota Fortuner,889900,2025,17185,autotrader.co.za,Unknown,2025 Toyota Fortuner 2.8GD-6 4x4 GR-Sport,Fortuner,748082.0
+2021 Toyota RAV4,369900,2021,85000,autotrader.co.za,Unknown,2021 Toyota RAV4 2.0 GX,Rav4,352590.62
+2022 Toyota Hilux,424880,2022,79667,autotrader.co.za,Unknown,2022 Toyota Hilux 2.4GD-6 Xtra Cab Raider,Hilux,535653.94
+2024 Toyota Urban Cruiser,329995,2024,20337,autotrader.co.za,Unknown,2024 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,327104.47
+2025 Toyota Hilux,669900,2025,500,autotrader.co.za,Unknown,2025 Toyota Hilux 2.8GD-6 Double Cab Raider auto,Hilux,734364.94
+2021 Toyota Hilux,339800,2021,125600,autotrader.co.za,Unknown,2021 Toyota Hilux 2.4GD S (Aircon),Hilux,494764.0
+2022 Toyota Fortuner,499900,2022,62000,autotrader.co.za,Unknown,2022 Toyota Fortuner 2.4GD-6 Auto,Fortuner,587802.4
+2025 Toyota Urban Cruiser,329990,2025,1500,autotrader.co.za,Unknown,2025 Toyota Urban Cruiser 1.5 XS,Urban Cruiser,337106.53
+2021 Toyota Starlet,229999,2021,84000,autotrader.co.za,Unknown,2021 Toyota Starlet 1.4 XS Auto,Starlet,209401.42
+2024 Toyota Starlet,284000,2024,23741,autotrader.co.za,Unknown,2024 Toyota Starlet 1.5 XR Manual,Starlet,263524.16
+2025 Toyota Corolla Cross,469900,2025,5500,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 XR,Corolla Cross,447123.84
+2025 Toyota Land Cruiser Prado,1539800,2025,7000,autotrader.co.za,Unknown,2025 Toyota Land Cruiser Prado 2.8GD VX-R,Land Cruiser,1598812.9
+2024 Toyota Starlet,259800,2024,9485,autotrader.co.za,Unknown,2024 Toyota Starlet 1.5 XR Manual,Starlet,298231.47
+2025 Toyota Hilux,534900,2025,1250,autotrader.co.za,Unknown,2025 Toyota Hilux 2.4GD-6 Single Cab 4x4 SR,Hilux,693820.06
+2025 Toyota Starlet,299000,2025,5094,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XR Auto,Starlet,288816.9
+2016 Toyota RAV4,269950,2016,81500,autotrader.co.za,Unknown,2016 Toyota RAV4 2.0 GX Auto,Rav4,250292.77
+2023 Toyota Corolla Cross,329900,2023,46000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 Xi,Corolla Cross,353562.4
+2023 Toyota Starlet,229990,2023,41555,autotrader.co.za,Unknown,2023 Toyota Starlet 1.5 XS Manual,Starlet,247438.25
+2017 Toyota Hilux,215000,2017,218000,autotrader.co.za,Unknown,2017 Toyota Hilux 2.0,Hilux,342641.75
+2019 Toyota Land Cruiser 200,999900,2019,145230,autotrader.co.za,Unknown,2019 Toyota Land Cruiser 200 4.5D-4D V8 GX-R,Land Cruiser,974350.3
+2019 Toyota Quantum,729900,2019,146500,autotrader.co.za,Unknown,2019 Toyota Quantum 2.8 LWB bus 9-seater VX Premium,Quantum,450100.38
+2025 Toyota Land Cruiser 300,2034900,2025,35000,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 300 3.3D GR-Sport,Land Cruiser,1453946.4
+2025 Toyota Corolla Quest,309900,2025,19010,autotrader.co.za,Unknown,2025 Toyota Corolla Quest 1.8 Prestige Auto,Corolla,441753.88
+2025 Toyota Land Cruiser Prado,1289900,2025,9000,autotrader.co.za,Unknown,2025 Toyota Land Cruiser Prado 2.8GD TX,Land Cruiser,1557080.8
+2020 Toyota Rush,274990,2020,112000,autotrader.co.za,Unknown,2020 Toyota Rush 1.5 S,Rush,240593.72
+2020 Toyota Hilux,599900,2020,70437,autotrader.co.za,Unknown,2020 Toyota Hilux 2.8GD-6 Xtra Cab Legend 50 Auto,Hilux,584626.2
+2025 Toyota Corolla Cross,484900,2025,18000,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 HEV XR,Corolla Cross,426380.78
+2025 Toyota Starlet,269900,2025,25200,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XS Auto,Starlet,274457.44
+2024 Toyota Corolla Cross,479950,2024,12146,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Hybrid Gr-sport,Corolla Cross,408286.0
+2021 Toyota Urban Cruiser,269900,2021,64500,autotrader.co.za,Unknown,2021 Toyota Urban Cruiser 1.5 XR,Urban Cruiser,252908.31
+2023 Toyota Starlet,259995,2023,35453,autotrader.co.za,Unknown,2023 Toyota Starlet 1.5 XS Auto,Starlet,254843.64
+2025 Toyota Vitz,189000,2025,7650,autotrader.co.za,Unknown,2025 Toyota Vitz 1.0,Vitz,201758.16
+2021 Toyota Hilux,244999,2021,64000,autotrader.co.za,Unknown,2021 Toyota Hilux 2.4GD S (Aircon),Hilux,512489.38
+2018 Toyota Fortuner,389995,2018,97000,autotrader.co.za,Unknown,2018 Toyota Fortuner 2.4GD-6,Fortuner,439973.12
+2019 Toyota Corolla Quest,154995,2019,153300,autotrader.co.za,Unknown,2019 Toyota Corolla Quest 1.6,Corolla,183502.95
+2020 Toyota Hilux,459950,2020,97400,autotrader.co.za,Unknown,2020 Toyota Hilux 2.8GD-6 Xtra Cab 4x4 Legend 50,Hilux,460846.5
+2025 Toyota Corolla Cross,409900,2025,25771,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 Hybrid XS,Corolla Cross,407789.5
+2025 Toyota Corolla Cross,399895,2025,16662,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 HEV XS,Corolla Cross,425173.53
+2022 Toyota Land Cruiser 300,1774990,2022,77000,autotrader.co.za,Unknown,2022 Toyota Land Cruiser 300 3.3D GR Sport,Land Cruiser,1314626.4
+2022 Toyota Urban Cruiser,269950,2022,43600,autotrader.co.za,Unknown,2022 Toyota Urban Cruiser 1.5 XR,Urban Cruiser,254523.19
+2020 Toyota Fortuner,569900,2020,61364,autotrader.co.za,Unknown,2020 Toyota Fortuner 2.8GD-6 4x4 Epic,Fortuner,548842.06
+2024 Toyota Urban Cruiser,339900,2024,14935,autotrader.co.za,Unknown,2024 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,330944.16
+2021 Toyota Corolla Cross,349900,2021,48000,autotrader.co.za,Unknown,2021 Toyota Corolla Cross 1.8 Hybrid XS,Corolla Cross,325449.12
+2023 Toyota Land Cruiser Prado,999989,2023,94000,autotrader.co.za,Unknown,2023 Toyota Land Cruiser Prado 2.8GD VX-L,Land Cruiser,1060361.9
+2023 Toyota Corolla Cross,404500,2023,35000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 GR-Sport,Corolla Cross,363046.8
+2025 Toyota Fortuner,879900,2025,15816,autotrader.co.za,Unknown,2025 Toyota Fortuner 2.8GD-6 4x4 GR-Sport,Fortuner,756303.2
+2025 Toyota Urban Cruiser,299900,2025,24420,autotrader.co.za,Unknown,2025 Toyota Urban Cruiser 1.5 XS,Urban Cruiser,338709.0
+2020 Toyota RAV4,349990,2020,78603,autotrader.co.za,Unknown,2020 Toyota RAV4 2.0 GX Auto,Rav4,337190.53
+2024 Toyota Corolla Cross,429995,2024,17180,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 XR,Corolla Cross,406891.1
+2025 Toyota Fortuner,889900,2025,10800,autotrader.co.za,Unknown,2025 Toyota Fortuner 2.8GD-6 4x4 GR-Sport,Fortuner,685165.44
+2024 Toyota Land Cruiser Prado,1145900,2024,41000,autotrader.co.za,Unknown,2024 Toyota Land Cruiser Prado 2.8GD VX,Land Cruiser,1327689.9
+2022 Toyota Hilux,799900,2022,82000,autotrader.co.za,Unknown,2022 Toyota Hilux 2.8GD-6 Double Cab 4x4 Legend RS,Hilux,535840.56
+2022 Toyota Corolla,369950,2022,61000,autotrader.co.za,Unknown,2022 Toyota Corolla 2.0 XR Auto,Corolla,263030.97
+2025 Toyota Starlet Cross,299900,2025,22607,autotrader.co.za,Unknown,2025 Toyota Starlet Cross 1.5 XS Manual,Starlet,284522.78
+2018 Toyota Hilux,399900,2018,113000,autotrader.co.za,Unknown,2018 Toyota Hilux 2.4GD-6 4x4 SRX,Hilux,461918.1
+2022 Toyota Hilux,399900,2022,86500,autotrader.co.za,Unknown,2022 Toyota Hilux 2.4GD-6 Xtra Cab Raider Auto,Hilux,515243.12
+2016 Toyota RAV4,249950,2016,147800,autotrader.co.za,Unknown,2016 Toyota RAV4 2.0 GX Auto,Rav4,234497.6
+2017 Toyota Corolla,179990,2017,234567,autotrader.co.za,Unknown,2017 Toyota Corolla 1.4D-4D Prestige,Corolla,148753.78
+2017 Toyota Etios,159950,2017,45200,autotrader.co.za,Unknown,2017 Toyota Etios hatch 1.5 Sprint,Etios,179026.56
+2024 Toyota Starlet,259900,2024,46537,autotrader.co.za,Unknown,2024 Toyota Starlet 1.5 XR Manual,Starlet,246303.45
+2021 Toyota Urban Cruiser,269899,2021,79000,autotrader.co.za,Unknown,2021 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,246432.2
+2025 Toyota Land Cruiser 79,1029990,2025,50,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 79 2.8GD-6 Single Cab,Land Cruiser,1457455.2
+2022 Toyota Corolla Cross,349900,2022,51220,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 XR,Corolla Cross,346838.5
+2025 Toyota Land Cruiser Prado,1539999,2025,1669,autotrader.co.za,Unknown,2025 Toyota Land Cruiser Prado 2.8GD VX-R,Land Cruiser,1298699.0
+2025 Toyota Starlet Cross,289990,2025,16626,autotrader.co.za,Unknown,2025 Toyota Starlet Cross 1.5 XS Manual,Starlet,274473.97
+2024 Toyota Starlet,219990,2024,31145,autotrader.co.za,Unknown,2024 Toyota Starlet 1.5 Xi,Starlet,267456.16
+2025 Toyota Corolla Cross,489900,2025,10,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 HEV XR,Corolla Cross,433926.6
+2025 Toyota Starlet Cross,345000,2025,26161,autotrader.co.za,Unknown,2025 Toyota Starlet Cross 1.5 XR Auto,Starlet,272685.44
+2025 Toyota Corolla Cross,489890,2025,12541,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 GR-Sport,Corolla Cross,429079.6
+2019 Toyota RAV4,329995,2019,136473,autotrader.co.za,Unknown,2019 Toyota RAV4 2.0 GX Auto,Rav4,317815.6
+2024 Toyota Quantum,1149890,2024,18500,autotrader.co.za,Unknown,2024 Toyota Quantum 2.8 SLWB Bus 14-seater GL Auto,Quantum,671500.56
+2022 Toyota Fortuner,499950,2022,123894,autotrader.co.za,Unknown,2022 Toyota Fortuner 2.4GD-6 Auto,Fortuner,535262.75
+2022 Toyota Corolla Cross,289850,2022,60343,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 Xi,Corolla Cross,333995.7
+2025 Toyota Corolla Cross,389900,2025,21667,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 XS,Corolla Cross,404717.5
+2023 Toyota Fortuner,599900,2023,92000,autotrader.co.za,Unknown,2023 Toyota Fortuner 2.8GD-6,Fortuner,558796.0
+2019 Toyota Fortuner,384999,2019,119000,autotrader.co.za,Unknown,2019 Toyota Fortuner 2.8GD-6 Auto,Fortuner,449209.25
+2023 Toyota Starlet,269900,2023,51089,autotrader.co.za,Unknown,2023 Toyota Starlet 1.5 XR Manual,Starlet,247671.06
+2023 Toyota Corolla Cross,359990,2023,78239,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 Hybrid XR,Corolla Cross,330498.28
+2023 Toyota RAV4,619990,2023,44589,autotrader.co.za,Unknown,2023 Toyota RAV4 2.5 Hybrid VX E-Four,Rav4,553456.3
+2024 Toyota Hilux,659900,2024,25638,autotrader.co.za,Unknown,2024 Toyota Hilux 2.8GD-6 Double Cab Raider auto,Hilux,580089.44
+2023 Toyota Land Cruiser 79,869900,2023,44372,autotrader.co.za,Unknown,2023 Toyota Land Cruiser 79 4.0 V6 Double Cab,Land Cruiser,1235206.4
+2023 Toyota Hilux,749900,2023,66750,autotrader.co.za,Unknown,2023 Toyota Hilux 2.8GD-6 Double Cab 4x4 Legend RS Auto,Hilux,530010.75
+2023 Toyota Corolla Cross,399995,2023,49000,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 GR Sport / GR-S,Corolla Cross,372841.4
+2023 Toyota Corolla Cross,309900,2023,73097,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 Xi,Corolla Cross,353418.5
+2025 Toyota Land Cruiser Prado,1589900,2025,500,autotrader.co.za,Unknown,2025 Toyota Land Cruiser Prado 2.8GD VX-R,Land Cruiser,1271949.1
+2022 Toyota C-HR,334900,2022,164000,autotrader.co.za,Unknown,2022 Toyota C-HR 1.2T Luxury,C-Hr,293368.22
+2023 Toyota Corolla Cross,369900,2023,27040,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 XR,Corolla Cross,358486.66
+2025 Toyota Quantum,609995,2025,35981,autotrader.co.za,Unknown,2025 Toyota Quantum 2.8 LWB Panel Van,Quantum,700530.06
+2025 Toyota Corolla Cross,399900,2025,8000,autotrader.co.za,Unknown,2025 Toyota Corolla Cross 1.8 Xi,Corolla Cross,429089.3
+2022 Toyota RAV4,439500,2022,90512,autotrader.co.za,Unknown,2022 Toyota RAV4 2.0 GX-R AWD,Rav4,450131.2
+2022 Toyota Urban Cruiser,239899,2022,55000,autotrader.co.za,Unknown,2022 Toyota Urban Cruiser 1.5 Xi,Urban Cruiser,250803.12
+2021 Toyota FJ Cruiser,719900,2021,115795,autotrader.co.za,Unknown,2021 Toyota FJ Cruiser FJ Cruiser,Other,520061.38
+2025 Toyota RAV4,689900,2025,3967,autotrader.co.za,Unknown,2025 Toyota RAV4 2.5 Hybrid GX-R E-Four,Rav4,748764.75
+2022 Toyota Hilux,479900,2022,66550,autotrader.co.za,Unknown,2022 Toyota Hilux 2.4GD-6 Xtra Cab Raider Auto,Hilux,522918.78
+2025 Toyota Starlet Cross,369995,2025,500,autotrader.co.za,Unknown,2025 Toyota Starlet Cross 1.5 XS Auto,Starlet,291036.6
+2024 Toyota Corolla Cross,419990,2024,45776,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Hybrid XS,Corolla Cross,376544.72
+2021 Toyota Starlet,189800,2021,151500,autotrader.co.za,Unknown,2021 Toyota Starlet 1.4 Xi,Starlet,194432.4
+2016 Toyota Hilux,280000,2016,298000,autotrader.co.za,Unknown,2016 Toyota Hilux 3.0D-4D Xtra Cab Raider Legend 45,Hilux,344230.44
+2024 Toyota Corolla Cross,399900,2024,29500,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Hybrid XS,Corolla Cross,383152.75
+2023 Toyota Corolla Cross,379000,2023,49500,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 GR Sport / GR-S,Corolla Cross,372841.4
+2023 Toyota Hilux,349900,2023,82581,autotrader.co.za,Unknown,2023 Toyota Hilux 2.4GD S (Aircon),Hilux,547017.56
+2022 Toyota Urban Cruiser,259995,2022,107507,autotrader.co.za,Unknown,2022 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,229137.12
+2024 Toyota Fortuner,599950,2024,16479,autotrader.co.za,Unknown,2024 Toyota Fortuner 2.4GD-6 Auto,Fortuner,791456.4
+2020 Toyota Hilux,215000,2020,102000,autotrader.co.za,Unknown,2020 Toyota Hilux 2.0 VVTi,Hilux,449226.34
+2024 Toyota Starlet Cross,329900,2024,22000,autotrader.co.za,Unknown,2024 Toyota Starlet Cross 1.5 XR Manual,Starlet,276239.72
+2024 Toyota Hilux,809900,2024,30917,autotrader.co.za,Unknown,2024 Toyota Hilux 2.8GD-6 Double Cab 4x4 Legend RS Auto,Hilux,616268.94
+2025 Toyota Hilux,389990,2025,5,autotrader.co.za,Unknown,2025 Toyota Hilux 2.4GD Single Cab S (Aircon),Hilux,498483.84
+2024 Toyota Urban Cruiser,299900,2024,28000,autotrader.co.za,Unknown,2024 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,327187.2
+2022 Toyota Fortuner,489900,2022,121212,autotrader.co.za,Unknown,2022 Toyota Fortuner 2.4GD-6 Auto,Fortuner,578681.6
+2024 Toyota Starlet Cross,284900,2024,17626,autotrader.co.za,Unknown,2024 Toyota Starlet Cross 1.5 XS Manual,Starlet,260824.53
+2023 Toyota Starlet,294900,2023,46000,autotrader.co.za,Unknown,2023 Toyota Starlet 1.5 XR Auto,Starlet,238762.61
+2022 Toyota Corolla Cross,319900,2022,60157,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 XS,Corolla Cross,333995.7
+2024 Toyota Hilux,809900,2024,64175,autotrader.co.za,Unknown,2024 Toyota Hilux 2.8GD-6 Double Cab 4x4 GR-Sport,Hilux,482687.38
+2021 Toyota Land Cruiser 79,669900,2021,63000,autotrader.co.za,Unknown,2021 Toyota Land Cruiser 79 4.0 V6,Land Cruiser,1239370.9
+2025 Toyota Hilux,469900,2025,5968,autotrader.co.za,Unknown,2025 Toyota Hilux 2.4GD-6 Single Cab Raider Manual,Hilux,658404.1
+2024 Toyota Land Cruiser 79,1029950,2024,66500,autotrader.co.za,Unknown,2024 Toyota Land Cruiser 79 2.8GD-6 Double Cab,Land Cruiser,1229699.9
+2020 Toyota Corolla Quest,184999,2020,40000,autotrader.co.za,Unknown,2020 Toyota Corolla Quest 1.8 Auto,Corolla,239213.17
+2022 Toyota Corolla Cross,359900,2022,71440,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 Hybrid XR,Corolla Cross,339664.9
+2022 Toyota Corolla Cross,289900,2022,44147,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 Xi,Corolla Cross,344933.72
+2023 Toyota Land Cruiser 300,1900000,2023,28768,autotrader.co.za,Unknown,2023 Toyota Land Cruiser 300 3.5T GR Sport,Land Cruiser,1399904.9
+2020 Toyota Etios,189995,2020,92720,autotrader.co.za,Unknown,2020 Toyota Etios Sedan 1.5 Sprint,Etios,174205.31
+2024 Toyota Corolla Cross,359990,2024,24500,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Hybrid XS,Corolla Cross,390997.06
+2018 Toyota RAV4,299900,2018,213145,autotrader.co.za,Unknown,2018 Toyota RAV4 2.2D-4D AWD VX,Rav4,226071.17
+2024 Toyota Vitz,189900,2024,23000,autotrader.co.za,Unknown,2024 Toyota Vitz 1.0 XR Manual,Vitz,195996.28
+2025 Toyota Land Cruiser 300,2099995,2025,12000,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 300 3.3D GR-Sport,Land Cruiser,1353571.8
+2023 Toyota Quantum,499950,2023,74000,autotrader.co.za,Unknown,2023 Toyota Quantum 2.5D-4D Sesfikile,Quantum,613467.06
+2020 Toyota Land Cruiser 76,979900,2020,77000,autotrader.co.za,Unknown,2020 Toyota Land Cruiser 76 4.5D-4D LX V8 Station Wagon,Land Cruiser,1262524.9
+2025 Toyota Fortuner,789995,2025,10000,autotrader.co.za,Unknown,2025 Toyota Fortuner 2.8GD-6 4x4,Fortuner,778382.94
+2024 Toyota Starlet,239900,2024,39830,autotrader.co.za,Unknown,2024 Toyota Starlet 1.5 Xi,Starlet,258561.36
+2017 Toyota Fortuner,349950,2017,215900,autotrader.co.za,Unknown,2017 Toyota Fortuner 2.4GD-6,Fortuner,348532.8
+2020 Toyota C-HR,369000,2020,60000,autotrader.co.za,Unknown,2020 Toyota C-HR 1.2T Luxury,C-Hr,321284.06
+2016 Toyota Fortuner,399900,2016,199000,autotrader.co.za,Unknown,2016 Toyota Fortuner 2.8GD-6 4x4 Auto,Fortuner,382942.53
+2022 Toyota Corolla Cross,359995,2022,33500,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 XR,Corolla Cross,343104.16
+2022 Toyota Hilux,729900,2022,51000,autotrader.co.za,Unknown,2022 Toyota Hilux 2.8GD-6 Double Cab 4x4 Legend Auto,Hilux,555829.7
+2023 Toyota Starlet,229899,2023,54000,autotrader.co.za,Unknown,2023 Toyota Starlet 1.5 Xi,Starlet,253308.42
+2022 Toyota Corolla Cross,279900,2022,115000,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 Xi,Corolla Cross,297818.88
+2025 Toyota Land Cruiser 76,1299900,2025,2000,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 76 2.8GD-6 Station Wagon VX,Land Cruiser,1300502.5
+2021 Toyota Aygo,154900,2021,37000,autotrader.co.za,Unknown,2021 Toyota Aygo 1.0,Other,804866.94
+2015 Toyota Fortuner,279995,2015,193200,autotrader.co.za,Unknown,2015 Toyota Fortuner 2.5D-4D,Fortuner,340541.5
+2025 Toyota Land Cruiser 76,1329900,2025,1000,autotrader.co.za,Unknown,2025 Toyota Land Cruiser 76 2.8GD-6 Station Wagon VX,Land Cruiser,1328825.8
+2023 Toyota Hilux,449990,2023,150000,autotrader.co.za,Unknown,2023 Toyota Hilux 2.4GD-6 Single Cab Raider,Hilux,447319.7
+2022 Toyota Starlet,219950,2022,99438,autotrader.co.za,Unknown,2022 Toyota Starlet 1.5 XS Manual,Starlet,177992.4
+2020 Toyota Rush,259900,2020,121000,autotrader.co.za,Unknown,2020 Toyota Rush 1.5 S Auto,Rush,229555.05
+2024 Toyota Quantum,599900,2024,51765,autotrader.co.za,Unknown,2024 Toyota Quantum 2.8 LWB Bus 11-Seater GL,Quantum,654586.94
+2018 Toyota Yaris,189899,2018,76300,autotrader.co.za,Unknown,2018 Toyota Yaris 1.5 Xi,Yaris,390042.78
+2023 Toyota RAV4,639900,2023,21000,autotrader.co.za,Unknown,2023 Toyota RAV4 2.5 VX AWD,Rav4,582624.06
+2024 Toyota Vitz,199900,2024,16500,autotrader.co.za,Unknown,2024 Toyota Vitz 1.0 XR Manual,Vitz,222013.84
+2015 Toyota Corolla,149990,2015,178000,autotrader.co.za,Unknown,2015 Toyota Corolla 1.3 Esteem,Corolla,137606.1
+2022 Toyota Urban Cruiser,269000,2022,111944,autotrader.co.za,Unknown,2022 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,237539.8
+2024 Toyota Urban Cruiser,329000,2024,21494,autotrader.co.za,Unknown,2024 Toyota Urban Cruiser 1.5 XR Auto,Urban Cruiser,324957.3
+2022 Toyota Fortuner,469900,2022,147000,autotrader.co.za,Unknown,2022 Toyota Fortuner 2.4GD-6 Auto,Fortuner,510368.06
+2023 Toyota Starlet,229900,2023,12000,autotrader.co.za,Unknown,2023 Toyota Starlet 1.5 Xi,Starlet,250682.48
+2022 Toyota Corolla Cross,329900,2022,69850,autotrader.co.za,Unknown,2022 Toyota Corolla Cross 1.8 XS,Corolla Cross,347646.66
+2024 Toyota Corolla Cross,385000,2024,24218,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 XS,Corolla Cross,390997.06
+2024 Toyota Fortuner,699900,2024,30000,autotrader.co.za,Unknown,2024 Toyota Fortuner 2.8GD-6 VX,Fortuner,726820.6
+2024 Toyota Corolla Cross,329900,2024,18500,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 Xi,Corolla Cross,410823.2
+2023 Toyota Starlet,259900,2023,28710,autotrader.co.za,Unknown,2023 Toyota Starlet 1.5 XS Auto,Starlet,235999.44
+2021 Toyota Fortuner,609000,2021,93182,autotrader.co.za,Unknown,2021 Toyota Fortuner 2.8GD-6 4x4 VX,Fortuner,546029.0
+2023 Toyota Corolla Cross,319990,2023,47588,autotrader.co.za,Unknown,2023 Toyota Corolla Cross 1.8 Xi,Corolla Cross,368553.16
+2015 Toyota Yaris,159990,2015,81094,autotrader.co.za,Unknown,2015 Toyota Yaris 1.0,Yaris,201571.53
+2020 Toyota Avanza,279999,2020,115000,autotrader.co.za,Unknown,2020 Toyota Avanza 1.5 SX,Avanza,263141.78
+2024 Toyota Corolla Cross,399900,2024,36593,autotrader.co.za,Unknown,2024 Toyota Corolla Cross 1.8 XR,Corolla Cross,382560.75
+2019 Toyota Quantum,349990,2019,144977,autotrader.co.za,Unknown,2019 Toyota Quantum 2.5D-4D S-Long Panel Van,Quantum,450687.84
+2024 Toyota Vitz,179900,2024,32792,autotrader.co.za,Unknown,2024 Toyota Vitz 1.0 Xr X-cite,Vitz,199429.38
+2019 Toyota Etios,189995,2019,48595,autotrader.co.za,Unknown,2019 Toyota Etios Cross 1.5 Xs,Etios,206583.78
+2025 Toyota Fortuner,749949,2025,21000,autotrader.co.za,Unknown,2025 Toyota Fortuner 2.8GD-6 48v 4x4,Fortuner,744461.4
+Toyota Rumion,369995,2025,202510,cars.co.za,Gauteng,Toyota Rumion,Rumion,362502.12
+2022 Toyota Agya,129900,2022,79000,autotrader.co.za,Unknown,2022 Toyota Agya 1.0,Agya,161931.16
+2025 Toyota Starlet,319950,2025,101,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XR Auto,Starlet,329751.38
+2017 Toyota Corolla Quest,169990,2017,168000,autotrader.co.za,Unknown,2017 Toyota Corolla Quest 1.6 auto,Corolla,159615.78
+2025 Toyota Starlet,232900,2025,23467,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 Xi,Starlet,285120.6
+2025 Toyota Hilux,499000,2025,3652,autotrader.co.za,Unknown,2025 Toyota Hilux 2.4GD-6 Single Cab Raider Manual,Hilux,702054.1
+2023 Toyota Corolla Quest,239500,2023,67500,autotrader.co.za,Unknown,2023 Toyota Corolla Quest 1.8 Plus,Corolla,268488.2
+2024 Toyota Hilux,929900,2024,26500,autotrader.co.za,Unknown,2024 Toyota Hilux 2.8GD-6 Double Cab 4x4 GR-Sport,Hilux,570191.56
+2019 Toyota Quantum,399000,2019,251307,autotrader.co.za,Unknown,2019 Toyota Quantum 2.8 LWB Bus 11-Seater GL,Quantum,431800.34
+2025 Toyota Starlet,249800,2025,21558,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XR Manual,Starlet,276138.38
+2025 Toyota Starlet,305900,2025,2500,autotrader.co.za,Unknown,2025 Toyota Starlet 1.5 XR Auto,Starlet,285672.12
