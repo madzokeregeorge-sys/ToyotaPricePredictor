@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data files (Large)
+*.json
+*.jsonl
+*.csv
+*.html
+*.txt
+!requirements.txt
+
+# Images
+*.png
+
+# Model checkpoints
+outputs/
+llama3_toyota_results/
+llama3_toyota_final/
+
+# OS
+.DS_Store
